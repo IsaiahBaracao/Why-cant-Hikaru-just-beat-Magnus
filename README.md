@@ -1,4 +1,12 @@
+> **New here?** Start with [`GETTING_STARTED.md`](GETTING_STARTED.md) for the beginner-friendly installation and launch guide. On Windows, run `RUN.bat` from the project folder.
+
 # Magnus vs Hikaru: Chess Rivalry Analysis
+
+## Automatic setup for new users
+
+On Windows, double-click `RUN.bat` to start the project. Alternatively, run `python main.py` from this folder. On the first launch, the program automatically creates a project-local `.venv`, installs every package listed in `requirements.txt`, and restarts inside that environment. It only repeats package installation when `requirements.txt` changes. An internet connection is required for the first installation and later dependency updates. Python 3 must already be installed.
+
+Do not run the analysis modules directly before setup. Start the project through `RUN.bat` or `python main.py`; the launcher prepares the environment before loading analysis code.
 
 A Python research project examining the head-to-head chess rivalry between **Magnus Carlsen** and **Hikaru Nakamura**.
 
@@ -165,7 +173,26 @@ You can also start the interactive menu with:
 python main.py
 ```
 
-Choose option 1 to view the saved charts, option 2 to run the core analysis, or option 3 to exit.
+Choose from the interactive menu:
+1. View the saved charts and explanations.
+2. View saved statistical results, including Stockfish findings (no engine run required).
+3. Run the core analysis (downloads missing PGN files).
+4. Run fresh Stockfish engine analysis (requires PGNs and Stockfish; may take a long time).
+5. Exit.
+
+You can also display the saved Stockfish tables directly:
+
+```bash
+python main.py --stockfish-results
+```
+
+To run a new Stockfish evaluation of the games:
+
+```bash
+python main.py --stockfish
+```
+
+The saved-results option reads the included processed CSV files and does not need raw PGNs or a Stockfish executable. The fresh-analysis option does need both and can take substantial time.
 
 **Important data-version note:** PGN Mentor updates its player archives. The current downloads may therefore contain games or metadata that differ from the historical source snapshot used to produce this project's saved 412-game results. The included processed files and charts preserve the reported research snapshot. Rerunning the core pipeline with a newer archive may update those outputs and may not reproduce exactly 412 games.
 
@@ -184,7 +211,7 @@ python -m analysis.head_to_head_era
 python -m analysis.head_to_head_elo_regression
 ```
 
-### Stockfish installation and move analysis
+### View saved Stockfish findings (no engine required)\n\n```bash\npython main.py --stockfish-results\n```\n\nThis displays the saved player-level centipawn-loss and error-rate tables, game-phase comparisons, and available opportunity summary. It does not rerun Stockfish.\n\n### Stockfish installation and move analysis
 
 Stockfish is not committed to the repository. On Windows 64-bit, install it locally with:
 
