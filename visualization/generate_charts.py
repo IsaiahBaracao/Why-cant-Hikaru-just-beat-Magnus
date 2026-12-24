@@ -203,13 +203,13 @@ lines=["# Magnus vs Hikaru — Visual Results and Interpretations","",
 "These figures are generated from the processed CSV files already included in this repository. Run `python -m visualization.generate_charts` from the repository root to rebuild them. The script does not rerun PGN parsing or Stockfish.","",
 "**Dataset:** 412 completed head-to-head games. Interpretations are descriptive unless a statistical test or confidence interval is explicitly mentioned. Association is not causation.",""]
 for i,item in enumerate(items,1):
-    lines += [f"## {item['title']}","",f"![{item['title']}](output/{item['file']})","",f"**What it means:** {item['interpretation']}","",f"**Important limitation:** {item['caveat']}",""]
+    lines += [f"## {item['title']}","",f"![{item['title']}]({item['file']})","",f"**What it means:** {item['interpretation']}","",f"**Important limitation:** {item['caveat']}",""]
 (OUT/"CHART_INTERPRETATIONS.md").write_text("\n".join(lines),encoding="utf-8")
 
 # HTML side-by-side report
 cards=[]
 for item in items:
-    cards.append(f"""<section class="card"><div class="chart"><img src="output/{html.escape(item['file'])}" alt="{html.escape(item['title'])}"></div><div class="words"><h2>{html.escape(item['title'])}</h2><h3>What it means</h3><p>{html.escape(item['interpretation'])}</p><h3>Important limitation</h3><p>{html.escape(item['caveat'])}</p></div></section>""")
+    cards.append(f"""<section class="card"><div class="chart"><img src="{html.escape(item['file'])}" alt="{html.escape(item['title'])}"></div><div class="words"><h2>{html.escape(item['title'])}</h2><h3>What it means</h3><p>{html.escape(item['interpretation'])}</p><h3>Important limitation</h3><p>{html.escape(item['caveat'])}</p></div></section>""")
 page="""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Magnus vs Hikaru — Visual Research Report</title>
 <style>body{font:16px/1.55 Arial,sans-serif;max-width:1200px;margin:32px auto;padding:0 18px;color:#20242a}h1{line-height:1.2}.intro{background:#f2f4f7;padding:16px;border-radius:8px;margin:20px 0}.card{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,0.85fr);gap:24px;align-items:center;padding:24px 0;border-bottom:1px solid #ddd}.chart img{width:100%;height:auto}.words h2{font-size:1.2rem;margin-top:0}.words h3{font-size:.95rem;margin-bottom:4px}.words p{margin-top:0}@media(max-width:760px){.card{grid-template-columns:1fr;gap:8px}}</style></head><body><h1>Magnus vs Hikaru: Visual Research Report</h1><div class="intro"><b>Dataset:</b> 412 completed head-to-head games across the processed research outputs.<br>Each chart is paired with an interpretation and a limitation. The report uses existing CSV results and does not rerun the Stockfish analysis.</div>"""+"".join(cards)+"</body></html>"
 (OUT/"index.html").write_text(page,encoding="utf-8")
