@@ -138,7 +138,11 @@ def show_menu():
         print("3. Run the core analysis (downloads missing PGN files)")
         print("4. Run fresh Stockfish engine analysis (time-consuming)")
         print("5. Exit")
-        choice = input("\nChoose an option [1-5]: ").strip()
+        try:
+            choice = input("\nChoose an option [1-5]: ").strip()
+        except EOFError:
+            print("\nNo keyboard input was received. Run RUN.bat from a normal PowerShell or Command Prompt window.")
+            return 1
 
         if choice == "1":
             view_charts()
@@ -146,12 +150,8 @@ def show_menu():
             from analysis.stockfish_results import show_saved_results
             show_saved_results()
         elif choice == "3":
-            confirm = input(
-                "\nThis downloads the current PGN Mentor archives if needed "
-                "and updates core CSV outputs.\nContinue? [y/N]: "
-            ).strip().lower()
-            if confirm in {"y", "yes"}:
-                run_analysis()
+            # Run immediately: selecting option 3 is the user's confirmation.
+            run_analysis()
         elif choice == "4":
             confirm = input(
                 "\nFresh Stockfish analysis can take a long time and requires "

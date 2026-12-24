@@ -176,7 +176,7 @@ python main.py
 Choose from the interactive menu:
 1. View the saved charts and explanations.
 2. View saved statistical results, including Stockfish findings (no engine run required).
-3. Run the core analysis (downloads missing PGN files).
+3. Run the core analysis (downloads missing PGN files; starts immediately).
 4. Run fresh Stockfish engine analysis (requires PGNs and Stockfish; may take a long time).
 5. Exit.
 

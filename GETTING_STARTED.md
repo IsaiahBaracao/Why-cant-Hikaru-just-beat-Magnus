@@ -49,9 +49,11 @@ rather than installing packages into your system-wide Python.
 
 ## 4. Use the program menu
 
-Follow the numbered choices shown in the terminal. The menu includes options
-for viewing saved charts and statistical results, running the core analysis,
-and running a fresh Stockfish analysis.
+Follow the numbered choices shown in the terminal. Type the number for the
+option you want, then press Enter. For example, type `3` and press Enter to
+start the core analysis; no second confirmation is required. The menu includes
+options for viewing saved charts and statistical results, running the core
+analysis, and running a fresh Stockfish analysis.
 
 - **Saved results** let you inspect results already included with the project.
 - **Fresh analysis** recalculates results and may take considerably longer.
