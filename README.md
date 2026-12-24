@@ -120,39 +120,58 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-## Obtain the raw PGN data
+## First-time user guide (recommended)
 
-The original PGN archives are intentionally **not included** in this repository. Download the files from the source and review its terms before redistributing them.
+You can explore the project's saved findings **without downloading any PGN files**.
 
-The project expects these exact local paths:
+### Option A — View the existing charts
+
+After installing the requirements, run:
+
+```bash
+python main.py --charts
+```
+
+This opens `visualization/output/index.html` in your web browser. The repository already includes the 13 chart images, the interactive-style HTML report, and written interpretations. You can also open the HTML file directly by double-clicking it in File Explorer.
+
+To regenerate the charts from the included processed CSV files:
+
+```bash
+python -m visualization.generate_charts
+```
+
+This chart-only route does not require the raw PGNs or Stockfish.
+
+### Option B — Run the core analysis from raw games
+
+Run:
+
+```bash
+python main.py --analyze
+```
+
+The program checks for these files:
 
 ```text
 data/raw/Carlsen.pgn
 data/raw/Nakamura.pgn
 ```
 
-The PGN Mentor player archive pages used by the project are:
+If either file is missing, it offers an automatic setup by downloading the corresponding player archive from PGN Mentor and extracting the PGN into `data/raw/`. You do not need to manually locate or extract the files.
 
-- Carlsen: https://pgnmentor.com/players/Carlsen.zip
-- Nakamura: https://pgnmentor.com/players/Nakamura.zip
-
-Download and extract the PGN files into `data/raw/`. The `.gitignore` excludes local `.pgn` files from Git.
-
-## Run the core pipeline
-
-From the repository root:
+You can also start the interactive menu with:
 
 ```bash
 python main.py
 ```
 
-The core pipeline runs:
+Choose option 1 to view the saved charts, option 2 to run the core analysis, or option 3 to exit.
 
-1. Head-to-head game extraction and deduplication.
-2. Basic statistical analysis.
-3. Opening analysis.
+**Important data-version note:** PGN Mentor updates its player archives. The current downloads may therefore contain games or metadata that differ from the historical source snapshot used to produce this project's saved 412-game results. The included processed files and charts preserve the reported research snapshot. Rerunning the core pipeline with a newer archive may update those outputs and may not reproduce exactly 412 games.
 
-The core extraction expects the two PGN files described above. It writes and updates CSV files in `data/processed/`.
+PGN Mentor describes its player PGN downloads as free and provides individual player archives. Please review the source's current terms before redistributing downloaded raw files. The downloaded PGNs remain local and are excluded from Git by `.gitignore`.
+
+Source page: https://www.pgnmentor.com/files.html
 
 ## Run additional analyses
 
