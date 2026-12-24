@@ -261,15 +261,6 @@ def analyze_serious_error(
 
     else:
 
-        beneficiary_is_white = (
-            beneficiary == identify_player(
-                # The player whose color is opposite
-                # to the blunderer's color.
-                ""
-            )
-        )
-
-        # Use the beneficiary color directly.
         beneficiary_is_white = beneficiary_color == chess.WHITE
 
         if game_result == "1-0":
@@ -351,6 +342,37 @@ def main():
                     error_row = game_errors[ply]
 
                     player = error_row["player"]
+
+                    # Validate the player against the PGN.
+                    actual_player = (
+                        identify_player(
+                            game.headers.get("White", "")
+                        )
+                        if board.turn == chess.WHITE
+                        else identify_player(
+                            game.headers.get("Black", "")
+                        )
+                    )
+
+                    if player != actual_player:
+                        raise ValueError(
+                            f"Player mismatch in game {game_id}, "
+                            f"ply {ply}: CSV says {player}, "
+                            f"but PGN says {actual_player}."
+                        )
+
+                    # Validate the CSV move against the PGN.
+                    actual_san = board.san(move)
+                    csv_san = str(
+                        error_row["move"]
+                    ).strip()
+
+                    if csv_san != actual_san:
+                        raise ValueError(
+                            f"Move mismatch in game {game_id}, "
+                            f"ply {ply}: CSV says {csv_san}, "
+                            f"but PGN says {actual_san}."
+                        )
 
                     next_move = (
                         moves[index + 1]
