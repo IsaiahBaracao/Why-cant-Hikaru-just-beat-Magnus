@@ -1,0 +1,13 @@
+analysis_group,magnus_color,games,unique_events,magnus_wins,draws,hikaru_wins,magnus_score_percent
+Blitz (inclusive),Black,54,43,23,21,10,62.04
+Blitz (inclusive),White,53,41,18,22,13,54.72
+Bullet (inclusive),Black,24,3,5,8,11,37.5
+Bullet (inclusive),White,25,3,14,7,4,70.0
+Mixed format,Black,41,7,7,21,13,42.68
+Mixed format,White,42,7,20,15,7,65.48
+Other / unclassified,Black,41,34,8,26,7,51.22
+Other / unclassified,White,48,39,22,23,3,69.79
+Rapid (verified),Black,29,11,8,16,5,55.17
+Rapid (verified),White,32,11,11,15,6,57.81
+Rapid-dominant (uncertain),Black,10,4,2,6,2,50.0
+Rapid-dominant (uncertain),White,13,5,7,4,2,69.23

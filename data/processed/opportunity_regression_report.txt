@@ -1,0 +1,67 @@
+OPPORTUNITY REGRESSION ANALYSIS
+======================================
+
+Error events: 1881
+Unique games: 320
+
+BASELINE MODEL
+                               GEE Regression Results                              
+===================================================================================
+Dep. Variable:         opportunity_created   No. Observations:                 1881
+Model:                                 GEE   No. clusters:                      320
+Method:                        Generalized   Min. cluster size:                   1
+                      Estimating Equations   Max. cluster size:                  26
+Family:                           Binomial   Mean cluster size:                 5.9
+Dependence structure:         Exchangeable   Num. iterations:                     7
+Date:                     Thu, 24 Dec 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         16:59:25
+============================================================================================================================================
+                                                                               coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                   -1.6405      0.261     -6.277      0.000      -2.153      -1.128
+C(beneficiary, Treatment(reference='Hikaru Nakamura'))[T.Magnus Carlsen]     0.3522      0.157      2.240      0.025       0.044       0.660
+C(beneficiary_color, Treatment(reference='Black'))[T.White]                  0.3974      0.153      2.599      0.009       0.098       0.697
+C(era, Treatment(reference='Early'))[T.Middle]                               0.1240      0.220      0.563      0.573      -0.308       0.556
+C(era, Treatment(reference='Early'))[T.Recent]                               0.1412      0.217      0.651      0.515      -0.284       0.566
+C(stage, Treatment(reference='Opening'))[T.Middlegame]                      -0.2801      0.155     -1.813      0.070      -0.583       0.023
+C(stage, Treatment(reference='Opening'))[T.Late Game]                       -0.3005      0.167     -1.801      0.072      -0.628       0.027
+==============================================================================
+Skew:                          1.4167   Kurtosis:                       0.0939
+Centered skew:                 1.1544   Centered kurtosis:              0.1395
+==============================================================================
+
+INTERACTION MODEL
+                               GEE Regression Results                              
+===================================================================================
+Dep. Variable:         opportunity_created   No. Observations:                 1881
+Model:                                 GEE   No. clusters:                      320
+Method:                        Generalized   Min. cluster size:                   1
+                      Estimating Equations   Max. cluster size:                  26
+Family:                           Binomial   Mean cluster size:                 5.9
+Dependence structure:         Exchangeable   Num. iterations:                     7
+Date:                     Thu, 24 Dec 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         16:59:25
+========================================================================================================================================================================================================
+                                                                                                                                           coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                                                                               -2.4231      0.525     -4.615      0.000      -3.452      -1.394
+C(beneficiary, Treatment(reference='Hikaru Nakamura'))[T.Magnus Carlsen]                                                                 1.5437      0.577      2.676      0.007       0.413       2.674
+C(beneficiary_color, Treatment(reference='Black'))[T.White]                                                                              0.6561      0.227      2.892      0.004       0.211       1.101
+C(era, Treatment(reference='Early'))[T.Middle]                                                                                           0.5277      0.549      0.962      0.336      -0.548       1.603
+C(era, Treatment(reference='Early'))[T.Recent]                                                                                           0.9456      0.524      1.805      0.071      -0.081       1.972
+C(stage, Treatment(reference='Opening'))[T.Middlegame]                                                                                  -0.2955      0.154     -1.917      0.055      -0.598       0.007
+C(stage, Treatment(reference='Opening'))[T.Late Game]                                                                                   -0.2945      0.165     -1.787      0.074      -0.618       0.028
+C(beneficiary, Treatment(reference='Hikaru Nakamura'))[T.Magnus Carlsen]:C(beneficiary_color, Treatment(reference='Black'))[T.White]    -0.4393      0.235     -1.867      0.062      -0.900       0.022
+C(beneficiary, Treatment(reference='Hikaru Nakamura'))[T.Magnus Carlsen]:C(era, Treatment(reference='Early'))[T.Middle]                 -0.5590      0.630     -0.888      0.375      -1.793       0.675
+C(beneficiary, Treatment(reference='Hikaru Nakamura'))[T.Magnus Carlsen]:C(era, Treatment(reference='Early'))[T.Recent]                 -1.2355      0.593     -2.082      0.037      -2.398      -0.073
+==============================================================================
+Skew:                          1.3996   Kurtosis:                       0.0816
+Centered skew:                 1.1428   Centered kurtosis:              0.1300
+==============================================================================
+
+MAIN PLAYER EFFECT
+
+Term: C(beneficiary, Treatment(reference='Hikaru Nakamura'))[T.Magnus Carlsen]
+Odds ratio: 1.4222
+95% CI: 1.0450 to 1.9356
+P-value: 0.025106

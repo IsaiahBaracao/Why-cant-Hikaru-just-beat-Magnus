@@ -1,0 +1,7 @@
+player,game_outcome,moves,average_loss,inaccuracies,mistakes,blunders,serious_errors_per_100_moves
+Hikaru Nakamura,Draw,9309,13.82,327,150,85,2.52
+Hikaru Nakamura,Loss,6990,228.76,684,378,185,8.05
+Hikaru Nakamura,Win,3884,122.32,237,132,59,4.92
+Magnus Carlsen,Draw,9287,13.79,318,142,92,2.52
+Magnus Carlsen,Loss,3839,262.72,333,178,123,7.84
+Magnus Carlsen,Win,7072,147.12,486,266,91,5.05

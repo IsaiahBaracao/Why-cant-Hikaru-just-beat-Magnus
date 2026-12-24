@@ -1,0 +1,10 @@
+term,threshold_1_coefficient,threshold_2_coefficient,absolute_difference
+"C(analysis_group, Treatment(reference='Rapid (verified)'))[T.Blitz (inclusive)]",0.4346868444259108,-0.007788753955665415,0.44247559838157624
+"C(analysis_group, Treatment(reference='Rapid (verified)'))[T.Bullet (inclusive)]",-0.06280575143822939,0.1297937193300473,0.1925994707682767
+"C(analysis_group, Treatment(reference='Rapid (verified)'))[T.Mixed format]",0.23436258927610543,0.13875004002624475,0.09561254924986068
+"C(analysis_group, Treatment(reference='Rapid (verified)'))[T.Other / unclassified]",1.2789932450661698,-0.371451843057405,1.6504450881235748
+"C(analysis_group, Treatment(reference='Rapid (verified)'))[T.Rapid-dominant (uncertain)]",0.5883419664301233,0.37770985927928763,0.21063210715083563
+"C(era, Treatment(reference='Early'))[T.Middle]",0.5156611415802397,-0.39869598890993796,0.9143571304901776
+"C(era, Treatment(reference='Early'))[T.Recent]",0.37472325188055106,-0.9124276021552422,1.2871508540357932
+"C(magnus_color, Treatment(reference='Black'))[T.White]",0.6156363119165785,0.6500999018592024,0.034463589942623885
+elo_difference_100,0.322719651341709,-0.3988154083336174,0.7215350596753264

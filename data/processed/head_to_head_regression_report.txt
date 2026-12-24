@@ -1,0 +1,58 @@
+MAGNUS VS HIKARU: MULTINOMIAL REGRESSION
+============================================================
+
+Games analyzed: 412
+Unique events: 159
+
+OUTCOME CODING
+------------------------------------------------------------
+0 = Hikaru win
+1 = Draw
+2 = Magnus win
+
+MODEL DESIGN
+------------------------------------------------------------
+Model: Multinomial logistic regression
+Reference outcome: Hikaru win
+Reference era: Early
+Reference Magnus color: Black
+Interaction: Era x Magnus color
+Standard errors: Cluster-robust by event
+
+MODEL SUMMARY
+------------------------------------------------------------
+                          MNLogit Regression Results                          
+==============================================================================
+Dep. Variable:           outcome_code   No. Observations:                  412
+Model:                        MNLogit   Df Residuals:                      400
+Method:                           MLE   Df Model:                           10
+Date:                Thu, 24 Dec 2026   Pseudo R-squ.:                 0.02853
+Time:                        22:18:08   Log-Likelihood:                -420.38
+converged:                       True   LL-Null:                       -432.72
+Covariance Type:              cluster   LLR p-value:                  0.005960
+=========================================================================================================================================================================
+                                                                                       outcome_code=1       coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                                                 2.7081      1.050      2.579      0.010       0.650       4.766
+C(era, Treatment(reference='Early'))[T.Middle]                                                           -2.2311      1.085     -2.056      0.040      -4.358      -0.104
+C(era, Treatment(reference='Early'))[T.Recent]                                                           -2.0864      1.081     -1.930      0.054      -4.205       0.032
+C(magnus_color, Treatment(reference='Black'))[T.White]                                                   -1.7918      0.734     -2.440      0.015      -3.231      -0.352
+C(era, Treatment(reference='Early'))[T.Middle]:C(magnus_color, Treatment(reference='Black'))[T.White]     2.6141      0.868      3.011      0.003       0.913       4.316
+C(era, Treatment(reference='Early'))[T.Recent]:C(magnus_color, Treatment(reference='Black'))[T.White]     1.8402      0.785      2.344      0.019       0.301       3.379
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                                                                       outcome_code=2       coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                                                 1.9459      0.941      2.067      0.039       0.101       3.791
+C(era, Treatment(reference='Early'))[T.Middle]                                                           -1.7452      0.994     -1.755      0.079      -3.694       0.204
+C(era, Treatment(reference='Early'))[T.Recent]                                                           -2.1352      0.978     -2.182      0.029      -4.053      -0.218
+C(magnus_color, Treatment(reference='Black'))[T.White]                                                   -0.8473      0.723     -1.171      0.241      -2.265       0.570
+C(era, Treatment(reference='Early'))[T.Middle]:C(magnus_color, Treatment(reference='Black'))[T.White]     1.9459      0.974      1.998      0.046       0.037       3.855
+C(era, Treatment(reference='Early'))[T.Recent]:C(magnus_color, Treatment(reference='Black'))[T.White]     1.7956      0.794      2.260      0.024       0.238       3.353
+=========================================================================================================================================================================
+
+LIMITATIONS
+------------------------------------------------------------
+This is an observational analysis.
+The model does not establish causation.
+Time control is excluded because the PGN records do not contain time-control metadata.
+The model controls for era and Magnus's color, but not player ratings or opening differences.

@@ -1,0 +1,5 @@
+metric,magnus_minus_hikaru_pp,ci_lower_pp,ci_upper_pp,bootstrap_iterations
+Opportunity creation,21.19,11.94,30.29,5000
+Opportunity preservation,-0.94,-10.59,8.62,5000
+Win after opportunity,5.55,-6.41,17.53,5000
+Win after preservation,7.9,-3.49,19.18,5000

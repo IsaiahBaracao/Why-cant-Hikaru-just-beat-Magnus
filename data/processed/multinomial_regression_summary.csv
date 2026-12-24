@@ -1,0 +1,2 @@
+model,observations,log_likelihood,aic,bic,events,converged
+Multinomial logistic regression,412,-420.38584450062626,876.7716890012525,949.150109289544,159,True

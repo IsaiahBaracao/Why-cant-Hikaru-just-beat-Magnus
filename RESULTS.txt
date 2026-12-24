@@ -1,0 +1,48 @@
+# Why-can-t-Hikaru-just-beat-Magnus-
+A Magnus vs Hikaru statistical analysis program using python. 
+
+**What is the program about?**
+The program is a statistical chess analysis project that examines the head-to-head rivalry between Magnus Carlsen and Hikaru Nakamura. It uses Python, chess game databases (PGN files), statistical methods, and the Stockfish chess engine to investigate the factors that may explain Magnus Carlsen's advantage over Hikaru Nakamura. The program analyzes their game results, playing color, openings, historical performance, time controls, move accuracy, and ability to create and convert winning opportunities.
+
+**What are the questions we are tackling?**
+The project aims to answer the following research questions:
+1. Who has the overall advantage in the head-to-head rivalry between Magnus Carlsen and Hikaru Nakamura?
+2. Does Magnus perform better when playing White compared to Black?
+3. Has the rivalry changed across different periods or eras?
+4. Do opening choices influence the players' head-to-head performance?
+5. Does either player demonstrate better move accuracy and make fewer serious mistakes?
+6. Which player is more successful at creating winning opportunities after an opponent makes a serious error?
+7. Does either player perform better in blitz, bullet, rapid, or mixed time-control formats?
+8. Does Magnus's advantage when playing White change depending on the time-control format?
+9. Do historical Elo ratings help explain the differences in their game outcomes?
+
+**What processes did we do to ensure accuracy and avoid mistakes?**
+To ensure the reliability of the analysis, we implemented several data-cleaning, verification, and statistical procedures:
+- Data collection and cleaning: We collected the players' chess games from PGN files, combined their records, removed duplicate games, and isolated 412 completed head-to-head games.
+- Data verification: We checked game outcomes, player identities, historical Elo ratings, and other available game information to ensure consistency.
+- Opening analysis: We classified openings using their ECO codes and grouped them into broader opening families.
+- Engine evaluation: We used Stockfish 19 to evaluate chess positions and estimate move-evaluation losses, serious errors, mistakes, and blunders.
+- Statistical testing: We used confidence intervals, hypothesis tests, regression models, and bootstrap methods to determine whether observed differences were statistically meaningful.
+- Event-clustered analysis: We accounted for the possibility that games played within the same tournament are related rather than completely independent.
+- Time-control verification: Because the PGN files lacked individual TimeControl headers, we examined tournament formats and available clock information. We distinguished verified classifications from likely or uncertain ones instead of assuming every game had a known time control.
+- Robustness checks: We compared alternative statistical models, examined the influence of individual tournaments, and performed 500 event-clustered bootstrap repetitions for both the additive and interaction models.
+- Cautious interpretation: We avoided treating statistical associations as proof of cause and effect, particularly when sample sizes were small or confidence intervals were wide.
+  
+**What did we find?**
+Our analysis produced the following major findings:
+- Overall performance: Magnus won 145 games, drew 184, and lost 83 out of 412 games, achieving a 57.52% score.
+- Playing color: Magnus scored 63.38% when playing White and 51.26% when playing Black.
+- Historical performance: His head-to-head score decreased from 64.29% in the early era to 54.57% in the recent era, although the overall difference was not statistically significant.
+- Opening performance: Magnus recorded his highest descriptive score in ECO family D at 64.47%, but opening differences were not sufficient to establish a particular opening advantage.
+- Move accuracy: Magnus had slightly fewer serious errors per 100 moves (4.42) than Hikaru (4.90), but their average evaluation losses were relatively close.
+- Winning opportunities: Magnus created qualifying winning opportunities in 55.21% of eligible games, compared with Hikaru's 34.04%.
+- Opportunity conversion: Both players preserved approximately 80% of their qualifying opportunities, with no statistically significant difference established.
+- Time controls: We found no convincing evidence that Magnus's advantage was significantly different across blitz, bullet, rapid, and mixed formats.
+- Color and time-control interaction: The additive model showed a consistent association between playing White and Magnus's win probability, but the interaction model did not establish that this relationship varied significantly across formats.
+- Historical Elo: Recorded rating differences did not significantly improve the adjusted regression model.
+
+
+**OVERALL SUMMARY**
+The study found that Magnus Carlsen holds a statistically meaningful head-to-head advantage over Hikaru Nakamura, achieving an overall score of 57.52% across 412 games. One of the clearest findings was the relationship between playing color and performance: Magnus scored 63.38% when playing White compared with 51.26% when playing Black. The analysis also revealed a modest advantage in engine-measured move quality, as Magnus recorded fewer serious errors per 100 moves than Hikaru. Furthermore, the historical results showed a gradual decrease in Magnus's head-to-head score across the three periods examined, although this decline was not statistically conclusive. Opening performance and historical Elo ratings provided additional context but did not independently offer strong explanations for the rivalry's outcome.
+
+One of the most important findings concerned the creation of winning opportunities. Magnus was significantly more likely to create a qualifying winning opportunity after receiving a serious error from Hikaru, with an opportunity rate of 55.21% compared with Hikaru's 34.04%. However, both players demonstrated similar ability to preserve these opportunities, and the study did not establish a statistically significant difference in their subsequent conversion rates. The time-control analysis also found no convincing evidence that Magnus's advantage was concentrated in a particular format. Overall, the results suggest that Magnus's head-to-head advantage is most clearly associated with his performance when playing White and his greater frequency of creating winning opportunities after opponent errors, rather than a proven substantial advantage in raw accuracy or any specific time-control format.

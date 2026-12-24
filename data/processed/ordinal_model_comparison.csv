@@ -1,0 +1,3 @@
+model,observations,log_likelihood,aic,bic
+Ordinal Model 1: Time control + era + color,412,-424.56003647846876,869.1200729569375,909.3303064504328
+Ordinal Model 2: Adds Elo difference,412,-424.43618412626506,870.8723682525301,915.1036250953749

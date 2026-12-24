@@ -1,0 +1,15 @@
+# Core data analysis
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+
+# Statistical modelling
+patsy>=0.5.6
+statsmodels>=0.14
+scikit-learn>=1.5
+
+# Chess PGN parsing and Stockfish UCI integration
+python-chess>=1.999
+
+# Research charts and reports
+matplotlib>=3.8

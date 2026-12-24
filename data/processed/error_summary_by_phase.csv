@@ -1,0 +1,7 @@
+player,phase,moves,average_loss,median_loss,inaccuracies,mistakes,blunders,serious_errors,total_errors,serious_errors_per_100_moves,all_errors_per_100_moves
+Hikaru Nakamura,Late Game,5052,278.33,1.0,303,191,145,336,639,6.65,12.65
+Hikaru Nakamura,Middlegame,6942,70.53,6.0,579,364,155,519,1098,7.48,15.82
+Hikaru Nakamura,Opening,8189,37.5,4.0,366,105,29,134,500,1.64,6.11
+Magnus Carlsen,Late Game,5086,216.96,1.0,255,173,130,303,558,5.96,10.97
+Magnus Carlsen,Middlegame,6926,140.66,5.0,576,309,155,464,1040,6.7,15.02
+Magnus Carlsen,Opening,8186,12.15,3.0,306,104,21,125,431,1.53,5.27

@@ -1,0 +1,7 @@
+games,magnus_wins,draws,hikaru_wins,magnus_score_percent,score_ci_lower,score_ci_upper,magnus_win_rate_percent,win_ci_lower,win_ci_upper,decisive_games,magnus_decisive_win_rate_percent,decisive_ci_lower,decisive_ci_upper,era,magnus_color
+26,12,10,4,65.38,51.92,78.85,46.15,28.76,64.54,16,75.0,50.5,89.82,Early,White
+23,7,15,1,63.04,52.17,73.91,30.43,15.6,50.87,8,87.5,52.91,97.76,Early,Black
+75,33,33,9,66.0,58.67,73.33,44.0,33.33,55.25,42,78.57,64.06,88.29,Middle,White
+69,22,29,18,52.9,44.2,61.59,31.88,22.09,43.58,40,55.0,39.83,69.29,Middle,Black
+112,47,43,22,61.16,54.02,68.3,41.96,33.24,51.22,69,68.12,56.42,77.91,Recent,White
+107,24,54,29,47.66,41.12,54.21,22.43,15.56,31.21,53,45.28,32.66,58.55,Recent,Black

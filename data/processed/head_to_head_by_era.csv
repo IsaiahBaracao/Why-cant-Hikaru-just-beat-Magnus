@@ -1,0 +1,4 @@
+era,games,magnus_wins,draws,hikaru_wins,magnus_score_percent,score_ci_lower,score_ci_upper,magnus_win_rate_percent,win_ci_lower,win_ci_upper,decisive_games,magnus_decisive_win_rate_percent,decisive_ci_lower,decisive_ci_upper
+Early,49,19,25,5,64.29,55.1,72.45,38.78,26.43,52.75,24,79.17,59.53,90.76
+Middle,144,55,62,27,59.72,53.82,65.62,38.19,30.66,46.34,82,67.07,56.34,76.28
+Recent,219,71,97,51,54.57,49.77,59.59,32.42,26.57,38.88,122,58.2,49.33,66.57

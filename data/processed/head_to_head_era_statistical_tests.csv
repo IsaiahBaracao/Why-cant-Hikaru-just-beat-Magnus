@@ -1,0 +1,8 @@
+comparison,test,statistic,p_value,odds_ratio,difference_pp,ci_lower_pp,ci_upper_pp
+Overall era vs game result,Chi-square,5.175620363034132,0.26974771588047336,,,,
+All games: Recent minus Early,Permutation test on score,,0.10394480275986201,2.7295774647887323,-9.71950424005219,-19.923935327555686,0.6057217407510973
+All games: Decisive wins,Fisher exact test,,0.0667467623606648,2.7295774647887323,,,
+Magnus as White: Recent minus Early,Permutation test on score,,0.655567221638918,1.4042553191489362,-4.223901098901095,-19.505494505494504,11.19763049450545
+Magnus as White: Decisive wins,Fisher exact test,,0.7660211222836149,1.4042553191489362,,,
+Magnus as Black: Recent minus Early,Permutation test on score,,0.06654667266636669,8.458333333333334,-15.37992685900041,-28.118650954896378,-2.783421373425432
+Magnus as Black: Decisive wins,Fisher exact test,,0.05288550381485553,8.458333333333334,,,

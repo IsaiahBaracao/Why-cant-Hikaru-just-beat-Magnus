@@ -1,0 +1,413 @@
+date,event,round,white,black,magnus_color,result,outcome,opening,eco,time_control,plies_played
+2005.07.17,GM,1,"Nakamura,H","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C91,Unknown,49
+2005.07.23,GM,6,"Carlsen,M","Nakamura,H",White,1/2-1/2,Draw,Unknown,D17,Unknown,60
+2008.10.26,Trophee CCAS GpB,3,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A30,Unknown,114
+2009.01.03,Aker CC Rapid,3,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E92,Unknown,90
+2009.01.04,Aker CC Blitz,3,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,D15,Unknown,106
+2009.01.04,Aker CC Rapid,6,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D14,Unknown,23
+2009.11.28,BNbank Blitz KO,3.4,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E32,Unknown,120
+2009.11.28,BNbank Blitz KO,3.1,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,A22,Unknown,92
+2009.11.28,BNbank Blitz KO,3.2,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E32,Unknown,152
+2009.11.28,BNbank Blitz KO,3.3,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,D85,Unknown,79
+2009.12.12,Chess Classic,4,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D17,Unknown,90
+2010.01.21,Corus A,5,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C77,Unknown,117
+2010.11.16,VI World Blitz,1.1,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,C53,Unknown,154
+2010.11.17,VI World Blitz,20.1,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,C11,Unknown,67
+2010.12.11,2nd London Chess Classic,4,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A10,Unknown,117
+2011.01.23,73rd Tata Steel GMA,8,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B92,Unknown,73
+2011.03.12,20th Amber Blindfold,1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,E47,Unknown,119
+2011.03.12,20th Amber Rapid,1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D10,Unknown,79
+2011.06.11,5th Kings Tournament,1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D31,Unknown,76
+2011.06.17,5th Kings Tournament,6,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C95,Unknown,67
+2011.09.30,4th Final Masters,4,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D55,Unknown,85
+2011.10.11,4th Final Masters,10,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D59,Unknown,86
+2011.11.25,6th Tal Memorial,9,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,E15,Unknown,116
+2011.12.05,3rd London Chess Classic,3,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C50,Unknown,81
+2012.01.25,74th Tata Steel GMA,10,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D15,Unknown,41
+2012.06.07,7th Tal Mem Blitz,5,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A30,Unknown,89
+2012.06.16,7th Mikhail Tal Memorial,7,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,E10,Unknown,86
+2012.07.23,45th Biel GM,1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B53,Unknown,78
+2012.07.28,45th Biel GM,6,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D91,Unknown,65
+2012.12.08,4th London Chess Classic,7.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B30,Unknown,112
+2013.01.26,75th Tata Steel GpA,12.4,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B32,Unknown,61
+2013.05.07,Norway Supreme Masters Blitz 2013,7.4,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A00,Unknown,123
+2013.05.10,Supreme Masters 2013,3.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C28,Unknown,75
+2013.06.12,8th Tal Mem Blitz,4,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A48,Unknown,134
+2013.06.22,8th Tal Memorial,8.5,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A13,Unknown,93
+2013.09.11,Sinquefield Cup 2013,3.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,E62,Unknown,84
+2013.09.14,Sinquefield Cup 2013,5.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C67,Unknown,64
+2014.01.29,Zurich CC Blitz 2014,5.3,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,C47,Unknown,80
+2014.02.01,Zurich Chess Challenge 2014,3.2,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,E20,Unknown,122
+2014.02.04,Zurich CC Rapid 2014,3.2,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B51,Unknown,140
+2014.04.21,Vugar Gashimov Mem 2014,2.2,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D12,Unknown,121
+2014.04.27,Vugar Gashimov Mem 2014,7.2,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,E20,Unknown,104
+2014.06.19,FIDE World Blitz 2014,10.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C45,Unknown,123
+2014.08.28,2nd Sinquefield Cup 2014,2.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C60,Unknown,64
+2014.09.03,2nd Sinquefield Cup 2014,7.2,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D10,Unknown,103
+2015.06.15,3rd Norway Blitz 2015,7.4,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A04,Unknown,127
+2015.06.22,3rd Norway Chess 2015,6.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D56,Unknown,190
+2015.08.31,3rd Sinquefield Cup 2015,8.2,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D31,Unknown,190
+2015.12.11,7th London Classic 2015,7.4,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D11,Unknown,155
+2016.06.09,GCT Rapid Paris 2016,5.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,E21,Unknown,70
+2016.06.11,GCT Blitz Paris 2016,9.5,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,D37,Unknown,118
+2016.06.12,GCT Blitz Paris 2016,18.2,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C65,Unknown,69
+2016.06.17,GCT Rapid YourNextMove,5.3,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,D38,Unknown,33
+2016.06.19,GCT Blitz YourNextMove,9.4,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,E11,Unknown,123
+2016.06.20,GCT Blitz YourNextMove,18.4,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,E21,Unknown,116
+2016.07.13,9th Masters Final 2016,1.2,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,B20,Unknown,100
+2016.07.19,9th Masters Final 2016,6.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,E06,Unknown,64
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,2,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A05,Unknown,128
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,3,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,E15,Unknown,44
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,4,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A05,Unknown,74
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,5,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,E46,Unknown,56
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,6,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,A46,Unknown,82
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,7,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,E46,Unknown,107
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,8,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,A07,Unknown,102
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,9,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,E17,Unknown,120
+2016.10.27,chess.com Blitz Final 3m+2spm 2016,11,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,E17,Unknown,164
+2016.10.27,chess.com Blitz Final 3m+2spm 2016,12,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A07,Unknown,79
+2016.10.27,chess.com Blitz Final 3m+2spm 2016,13,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,A01,Unknown,56
+2016.10.27,chess.com Blitz Final 3m+2spm 2016,14,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A04,Unknown,204
+2016.10.27,chess.com Blitz Final 3m+2spm 2016,15,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C67,Unknown,107
+2016.10.27,chess.com Blitz Final 3m+2spm 2016,16,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A07,Unknown,121
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,18,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,E66,Unknown,83
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,19,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,A46,Unknown,79
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,20,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B06,Unknown,53
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,21,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,E14,Unknown,83
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,22,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B04,Unknown,79
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,23,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C28,Unknown,125
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,24,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B52,Unknown,153
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,25,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C28,Unknown,211
+2016.12.30,World Blitz 2016,14.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D11,Unknown,111
+2017.06.05,5th Norway Blitz 2017,1.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D00,Unknown,133
+2017.06.08,5th Norway Chess 2017,3.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B90,Unknown,80
+2017.06.22,GCT Rapid Paris 2017,6.3,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D11,Unknown,71
+2017.06.24,GCT Blitz Paris 2017,8.5,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C50,Unknown,220
+2017.06.25,GCT Blitz Paris 2017,17.1,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,D11,Unknown,125
+2017.08.08,5th Sinquefield Cup 2017,6.2,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D37,Unknown,188
+2017.10.01,chess.com IoM Masters,9.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D37,Unknown,36
+2017.12.08,9th London Classic 2017,6.3,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C45,Unknown,145
+2018.01.03,chess.com Speed 1m+1spm 2017,4.23,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B11,Unknown,80
+2018.01.03,chess.com Speed 3m+2spm 2017,4.16,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B72,Unknown,154
+2018.01.03,chess.com Speed 1m+1spm 2017,4.20,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A04,Unknown,52
+2018.01.03,chess.com Speed 1m+1spm 2017,4.19,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B35,Unknown,187
+2018.01.03,chess.com Speed 1m+1spm 2017,4.18,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A07,Unknown,59
+2018.01.03,chess.com Speed 3m+2spm 2017,4.15,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A01,Unknown,80
+2018.01.03,chess.com Speed 3m+2spm 2017,4.14,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B90,Unknown,93
+2018.01.03,chess.com Speed 3m+2spm 2017,4.13,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A01,Unknown,129
+2018.01.03,chess.com Speed 3m+2spm 2017,4.11,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,A01,Unknown,132
+2018.01.03,chess.com Speed 3m+2spm 2017,4.10,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B52,Unknown,131
+2018.01.03,chess.com Speed 5m+2spm 2017,4.8,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,E90,Unknown,123
+2018.01.03,chess.com Speed 5m+2spm 2017,4.7,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,C45,Unknown,140
+2018.01.03,chess.com Speed 1m+1spm 2017,4.26,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B52,Unknown,79
+2018.01.03,chess.com Speed 1m+1spm 2017,4.25,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,A01,Unknown,31
+2018.01.03,chess.com Speed 1m+1spm 2017,4.24,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C01,Unknown,51
+2018.01.03,chess.com Speed 5m+2spm 2017,4.5,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,D11,Unknown,72
+2018.01.03,chess.com Speed 5m+2spm 2017,4.6,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A07,Unknown,150
+2018.01.03,chess.com Speed 5m+2spm 2017,4.2,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A07,Unknown,132
+2018.01.03,chess.com Speed 1m+1spm 2017,4.21,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,D15,Unknown,96
+2018.01.03,chess.com Speed 1m+1spm 2017,4.22,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B52,Unknown,69
+2018.01.03,chess.com Speed 5m+2spm 2017,4.4,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A07,Unknown,105
+2018.01.03,chess.com Speed 5m+2spm 2017,4.3,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,D37,Unknown,83
+2018.01.03,chess.com Speed 3m+2spm 2017,4.12,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E60,Unknown,132
+2018.01.03,chess.com Speed 5m+2spm 2017,4.1,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,A45,Unknown,94
+2018.05.27,6th Norway Blitz 2018,9.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B09,Unknown,75
+2018.06.01,6th Norway Chess 2018,4.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D55,Unknown,66
+2018.08.27,6th Sinquefield Cup 2018,9.2,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D37,Unknown,193
+2018.12.28,World Rapid 2018,15.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D30,Unknown,116
+2018.12.30,World Blitz 2018,17.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D37,Unknown,46
+2019.05.08,Cote d'Ivoire Rapid 2019,3.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A18,Unknown,64
+2019.05.11,Cote d'Ivoire Blitz 2019,9.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C47,Unknown,90
+2019.05.12,Cote d'Ivoire Blitz 2019,18.1,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,D30,Unknown,90
+2019.07.01,Croatia GCT 2019,6.2,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D37,Unknown,85
+2019.08.23,7th Sinquefield Cup 2019,6.4,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B31,Unknown,60
+2019.11.23,Tata Steel India Rapid,4.3,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A28,Unknown,101
+2019.11.25,Tata Steel India Blitz,3.3,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D30,Unknown,63
+2019.11.26,Tata Steel India Blitz,12.3,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C67,Unknown,40
+2019.12.28,World Rapid 2019,15.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B31,Unknown,43
+2019.12.29,World Blitz 2019,11.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C78,Unknown,53
+2019.12.30,World Blitz TB 2019,1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C65,Unknown,124
+2019.12.30,World Blitz TB 2019,2,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D02,Unknown,59
+2020.04.18,Carlsen Inv Prelim,1.1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D37,Unknown,133
+2020.04.18,Carlsen Inv Prelim,1.3,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D37,Unknown,111
+2020.04.18,Carlsen Inv Prelim,1.5,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B80,Unknown,64
+2020.04.18,Carlsen Inv Prelim,1.4,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,B82,Unknown,61
+2020.04.18,Carlsen Inv Prelim,1.2,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C78,Unknown,79
+2020.05.03,Carlsen Inv Final 4,2.1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A29,Unknown,167
+2020.05.03,Carlsen Inv Final 4,2.3,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D37,Unknown,103
+2020.05.03,Carlsen Inv Final 4,2.4,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D52,Unknown,114
+2020.05.03,Carlsen Inv Final 4,2.2,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,D37,Unknown,113
+2020.05.19,Lindores Abbey Prelim,4.5,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D37,Unknown,101
+2020.05.28,Lindores Abbey Final 8,2.13,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B06,Unknown,59
+2020.05.28,Lindores Abbey Final 8,2.11,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C45,Unknown,93
+2020.05.28,Lindores Abbey Final 8,2.12,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,C65,Unknown,82
+2020.05.29,Lindores Abbey Final 8,2.21,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C65,Unknown,65
+2020.05.29,Lindores Abbey Final 8,2.22,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C45,Unknown,142
+2020.05.29,Lindores Abbey Final 8,2.24,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C53,Unknown,86
+2020.05.29,Lindores Abbey Final 8,2.23,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C67,Unknown,65
+2020.05.30,Lindores Abbey Final 8,2.34,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C88,Unknown,71
+2020.05.30,Lindores Abbey Final 8,2.31,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C47,Unknown,83
+2020.05.30,Lindores Abbey Final 8,2.33,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D37,Unknown,91
+2020.05.30,Lindores Abbey Final 8,2.32,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C81,Unknown,67
+2020.05.30,Lindores Abbey Final 8,2.35,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,D37,Unknown,84
+2020.06.20,Chessable Masters GpA,1.3,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B30,Unknown,145
+2020.06.22,Chessable Masters GpA,6.3,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D37,Unknown,55
+2020.08.14,Carlsen Tour Final 2020,2.11,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B90,Unknown,98
+2020.08.14,Carlsen Tour Final 2020,2.12,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,D37,Unknown,112
+2020.08.14,Carlsen Tour Final 2020,2.13,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B90,Unknown,127
+2020.08.14,Carlsen Tour Final 2020,2.14,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A28,Unknown,142
+2020.08.15,Carlsen Tour Final 2020,2.25,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D30,Unknown,149
+2020.08.15,Carlsen Tour Final 2020,2.26,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,C65,Unknown,58
+2020.08.15,Carlsen Tour Final 2020,2.21,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,D37,Unknown,90
+2020.08.15,Carlsen Tour Final 2020,2.23,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A20,Unknown,117
+2020.08.16,Carlsen Tour Final 2020,2.32,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C67,Unknown,33
+2020.08.16,Carlsen Tour Final 2020,2.31,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,C65,Unknown,90
+2020.08.16,Carlsen Tour Final 2020,2.33,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C65,Unknown,78
+2020.08.16,Carlsen Tour Final 2020,2.34,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D02,Unknown,90
+2020.08.16,Carlsen Tour Final 2020,2.35,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C65,Unknown,43
+2020.08.16,Carlsen Tour Final 2020,2.36,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A20,Unknown,146
+2020.08.17,Carlsen Tour Final 2020,2.43,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C50,Unknown,71
+2020.08.17,Carlsen Tour Final 2020,2.44,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C65,Unknown,80
+2020.08.17,Carlsen Tour Final 2020,2.41,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A20,Unknown,125
+2020.08.17,Carlsen Tour Final 2020,2.42,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C65,Unknown,76
+2020.08.18,Carlsen Tour Final 2020,2.52,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C50,Unknown,87
+2020.08.18,Carlsen Tour Final 2020,2.55,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B03,Unknown,116
+2020.08.18,Carlsen Tour Final 2020,2.54,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D02,Unknown,92
+2020.08.18,Carlsen Tour Final 2020,2.53,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C67,Unknown,63
+2020.08.18,Carlsen Tour Final 2020,2.57,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E29,Unknown,106
+2020.08.18,Carlsen Tour Final 2020,2.51,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C67,Unknown,107
+2020.08.18,Carlsen Tour Final 2020,2.56,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E94,Unknown,160
+2020.08.19,Carlsen Tour Final 2020,2.61,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,E47,Unknown,81
+2020.08.19,Carlsen Tour Final 2020,2.62,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C65,Unknown,140
+2020.08.19,Carlsen Tour Final 2020,2.64,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,C65,Unknown,80
+2020.08.20,Carlsen Tour Final 2020,2.72,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B31,Unknown,147
+2020.08.20,Carlsen Tour Final 2020,2.77,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C65,Unknown,134
+2020.08.20,Carlsen Tour Final 2020,2.71,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,C65,Unknown,86
+2020.08.20,Carlsen Tour Final 2020,2.74,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A20,Unknown,133
+2020.08.20,Carlsen Tour Final 2020,2.75,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C65,Unknown,101
+2020.08.20,Carlsen Tour Final 2020,2.73,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C65,Unknown,61
+2020.08.20,Carlsen Tour Final 2020,2.76,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A28,Unknown,85
+2020.09.15,Saint Louis Rapid 2020,1.1,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B12,Unknown,68
+2020.09.18,Saint Louis Blitz 2020,1.1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A22,Unknown,97
+2020.09.19,Saint Louis Blitz 2020,10.1,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,B42,Unknown,45
+2020.11.24,Skilling Open Prelim,11.4,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C24,Unknown,69
+2020.12.28,Airthings Masters Prelim,10.5,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C67,Unknown,107
+2021.02.07,Opera Euro Rapid Prelim,10.3,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D37,Unknown,65
+2021.03.15,Magnus Carlsen Inv Prelim,15.3,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C20,Unknown,12
+2021.04.25,NIC Classic Prelim 2021,10.8,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C53,Unknown,113
+2021.05.01,NIC Classic KO 2021,3.12,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C65,Unknown,76
+2021.05.01,NIC Classic KO 2021,3.13,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C53,Unknown,180
+2021.05.01,NIC Classic KO 2021,3.11,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,E32,Unknown,129
+2021.05.01,NIC Classic KO 2021,3.14,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,D11,Unknown,74
+2021.05.02,NIC Classic KO 2021,3.22,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C53,Unknown,47
+2021.05.02,NIC Classic KO 2021,3.23,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,D31,Unknown,77
+2021.05.02,NIC Classic KO 2021,3.24,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B22,Unknown,86
+2021.05.02,NIC Classic KO 2021,3.21,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,E35,Unknown,97
+2021.05.25,FTX Crypto Cup Prelim,11.8,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C53,Unknown,102
+2021.05.26,FTX Crypto Cup KO 2021,1.12,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C50,Unknown,61
+2021.05.26,FTX Crypto Cup KO 2021,1.13,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C65,Unknown,115
+2021.05.26,FTX Crypto Cup KO 2021,1.11,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C80,Unknown,71
+2021.05.26,FTX Crypto Cup KO 2021,1.14,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C50,Unknown,73
+2021.05.27,FTX Crypto Cup KO 2021,1.32,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,C65,Unknown,74
+2021.05.27,FTX Crypto Cup KO 2021,1.21,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,C50,Unknown,114
+2021.05.27,FTX Crypto Cup KO 2021,1.24,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C65,Unknown,71
+2021.05.27,FTX Crypto Cup KO 2021,1.23,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A00,Unknown,94
+2021.05.27,FTX Crypto Cup KO 2021,1.31,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D37,Unknown,45
+2021.05.27,FTX Crypto Cup KO 2021,1.22,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B51,Unknown,97
+2021.09.29,Meltwater Tour Final 2021,5.3,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C65,Unknown,120
+2021.09.29,Meltwater Tour Final 2021,5.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,E01,Unknown,111
+2021.09.29,Meltwater Tour Final 2021,5.1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C65,Unknown,129
+2021.12.28,World Rapid 2021,13.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D37,Unknown,131
+2022.09.27,Titled Tue 27th Sep Early,7,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,E06,Unknown,81
+2022.09.27,Titled Tue 27th Sep Late,9,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B06,Unknown,164
+2022.10.11,Titled Tue 11th Oct Early,9,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,A00,Unknown,63
+2022.12.18,chess.com SpeedChess 2022,4.16,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C67,Unknown,64
+2022.12.18,chess.com SpeedChess 2022,4.29,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D02,Unknown,119
+2022.12.18,chess.com SpeedChess 2022,4.210,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C89,Unknown,91
+2022.12.18,chess.com SpeedChess 2022,4.31,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E10,Unknown,58
+2022.12.18,chess.com SpeedChess 2022,4.32,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B42,Unknown,150
+2022.12.18,chess.com SpeedChess 2022,4.33,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D02,Unknown,63
+2022.12.18,chess.com SpeedChess 2022,4.34,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,C89,Unknown,106
+2022.12.18,chess.com SpeedChess 2022,4.35,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,A46,Unknown,120
+2022.12.18,chess.com SpeedChess 2022,4.36,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C67,Unknown,57
+2022.12.18,chess.com SpeedChess 2022,4.37,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,E10,Unknown,179
+2022.12.18,chess.com SpeedChess 2022,4.38,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C07,Unknown,57
+2022.12.18,chess.com SpeedChess 2022,4.39,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C65,Unknown,151
+2022.12.18,chess.com SpeedChess 2022,4.11,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C89,Unknown,78
+2022.12.18,chess.com SpeedChess 2022,4.21,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D02,Unknown,69
+2022.12.18,chess.com SpeedChess 2022,4.28,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B09,Unknown,31
+2022.12.18,chess.com SpeedChess 2022,4.27,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D02,Unknown,107
+2022.12.18,chess.com SpeedChess 2022,4.26,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C07,Unknown,70
+2022.12.18,chess.com SpeedChess 2022,4.25,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E06,Unknown,42
+2022.12.18,chess.com SpeedChess 2022,4.24,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C95,Unknown,98
+2022.12.18,chess.com SpeedChess 2022,4.23,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C67,Unknown,52
+2022.12.18,chess.com SpeedChess 2022,4.22,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C89,Unknown,124
+2022.12.18,chess.com SpeedChess 2022,4.12,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,E90,Unknown,136
+2022.12.18,chess.com SpeedChess 2022,4.19,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B98,Unknown,79
+2022.12.18,chess.com SpeedChess 2022,4.18,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E06,Unknown,72
+2022.12.18,chess.com SpeedChess 2022,4.17,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,E60,Unknown,67
+2022.12.18,chess.com SpeedChess 2022,4.15,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,A47,Unknown,69
+2022.12.18,chess.com SpeedChess 2022,4.14,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,E06,Unknown,96
+2022.12.18,chess.com SpeedChess 2022,4.13,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,D27,Unknown,95
+2022.12.20,Titled Tue 20th Dec Late,7,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D02,Unknown,133
+2022.12.29,World Blitz 2022,8.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D41,Unknown,41
+2023.01.03,Titled Tue 3rd Jan Early,11,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,A00,Unknown,95
+2023.01.24,Titled Tue 24th Jan Late,9,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,A00,Unknown,77
+2023.02.08,Airthings Masters Div 1 W,3.3,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,E11,Unknown,50
+2023.02.08,Airthings Masters Div 1 W,3.4,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C89,Unknown,42
+2023.02.08,Airthings Masters Div 1 W,3.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D77,Unknown,146
+2023.02.08,Airthings Masters Div 1 W,3.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A05,Unknown,88
+2023.02.08,Airthings Masters Div 1 W,3.5,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A05,Unknown,120
+2023.02.10,Airthings Masters Div 1 W,4.1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D37,Unknown,100
+2023.02.10,Airthings Masters Div 1 W,4.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A07,Unknown,90
+2023.02.10,Airthings Masters Div 1 W,4.3,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B51,Unknown,263
+2023.02.10,Airthings Masters Div 1 W,4.4,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A07,Unknown,77
+2023.02.28,Titled Tue 28th Feb Early,7,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A00,Unknown,43
+2023.04.06,Chessable Masters Div 1 L,4.3,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,A28,Unknown,126
+2023.04.06,Chessable Masters Div 1 L,4.2,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,E46,Unknown,56
+2023.04.06,Chessable Masters Div 1 L,4.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B10,Unknown,67
+2023.05.09,Titled Tue 9th May Early,9,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,A00,Unknown,106
+2023.05.09,Titled Tue 9th May Late,10,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C00,Unknown,103
+2023.05.29,11th Norway Blitz 2023,6.1,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,D03,Unknown,152
+2023.06.01,11th Norway Armageddon,3.1,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,C39,Unknown,80
+2023.06.01,11th Norway Chess 2023,3.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C89,Unknown,61
+2023.07.04,Titled Tue 4th Jul Late,10,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B00,Unknown,70
+2023.07.11,Titled Tue 11th Jul Late,11,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B00,Unknown,74
+2023.07.21,Bullet Chess Winners 2023,5.15,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B01,Unknown,40
+2023.07.21,Bullet Chess Winners 2023,5.14,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B06,Unknown,93
+2023.07.21,Bullet Chess Winners 2023,5.18,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B06,Unknown,38
+2023.07.21,Bullet Chess Winners 2023,5.19,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B10,Unknown,166
+2023.07.21,Bullet Chess Winners 2023,5.11,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C47,Unknown,49
+2023.07.21,Bullet Chess Winners 2023,5.22,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B06,Unknown,75
+2023.07.21,Bullet Chess Winners 2023,5.23,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,B23,Unknown,91
+2023.07.21,Bullet Chess Winners 2023,5.24,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B06,Unknown,177
+2023.07.21,Bullet Chess Winners 2023,5.25,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B01,Unknown,68
+2023.07.21,Bullet Chess Winners 2023,5.13,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B23,Unknown,131
+2023.07.21,Bullet Chess Winners 2023,5.27,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B23,Unknown,106
+2023.07.21,Bullet Chess Winners 2023,5.28,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B06,Unknown,98
+2023.07.21,Bullet Chess Winners 2023,5.29,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,B23,Unknown,91
+2023.07.21,Bullet Chess Winners 2023,5.30,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B06,Unknown,95
+2023.07.21,Bullet Chess Winners 2023,5.31,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,B10,Unknown,137
+2023.07.21,Bullet Chess Winners 2023,5.32,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,B06,Unknown,116
+2023.07.21,Bullet Chess Winners 2023,5.12,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,B06,Unknown,112
+2023.07.21,Bullet Chess Winners 2023,5.8,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B06,Unknown,95
+2023.07.21,Bullet Chess Winners 2023,5.10,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E62,Unknown,230
+2023.07.21,Bullet Chess Winners 2023,5.9,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C00,Unknown,85
+2023.07.21,Bullet Chess Winners 2023,5.5,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C25,Unknown,83
+2023.07.21,Bullet Chess Winners 2023,5.7,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B02,Unknown,142
+2023.07.21,Bullet Chess Winners 2023,5.6,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,B00,Unknown,106
+2023.07.21,Bullet Chess Winners 2023,5.2,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B00,Unknown,106
+2023.07.21,Bullet Chess Winners 2023,5.4,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B06,Unknown,123
+2023.07.21,Bullet Chess Winners 2023,5.3,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,B01,Unknown,65
+2023.07.21,Bullet Chess Winners 2023,5.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C45,Unknown,87
+2023.07.21,Bullet Chess Winners 2023,5.20,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B06,Unknown,96
+2023.07.21,Bullet Chess Winners 2023,5.21,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C28,Unknown,146
+2023.07.21,Bullet Chess Winners 2023,5.16,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B06,Unknown,141
+2023.07.21,Bullet Chess Winners 2023,5.17,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A05,Unknown,150
+2023.07.21,Bullet Chess Winners 2023,5.26,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B06,Unknown,101
+2023.08.23,chess.com SpeedChess Q2Sw,8,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A00,Unknown,91
+2023.09.22,chess.com SpeedChess 2023,4.25,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,B30,Unknown,71
+2023.09.22,chess.com SpeedChess 2023,4.23,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B30,Unknown,126
+2023.09.22,chess.com SpeedChess 2023,4.21,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B30,Unknown,130
+2023.09.22,chess.com SpeedChess 2023,4.20,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C72,Unknown,258
+2023.09.22,chess.com SpeedChess 2023,4.19,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,B10,Unknown,69
+2023.09.22,chess.com SpeedChess 2023,4.18,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C72,Unknown,201
+2023.09.22,chess.com SpeedChess 2023,4.17,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B30,Unknown,92
+2023.09.22,chess.com SpeedChess 2023,4.16,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C67,Unknown,129
+2023.09.22,chess.com SpeedChess 2023,4.15,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B31,Unknown,72
+2023.09.22,chess.com SpeedChess 2023,4.14,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,C67,Unknown,102
+2023.09.22,chess.com SpeedChess 2023,4.13,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C84,Unknown,139
+2023.09.22,chess.com SpeedChess 2023,4.12,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C65,Unknown,118
+2023.09.22,chess.com SpeedChess 2023,4.11,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,B30,Unknown,51
+2023.09.22,chess.com SpeedChess 2023,4.10,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E16,Unknown,48
+2023.09.22,chess.com SpeedChess 2023,4.9,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,B40,Unknown,83
+2023.09.22,chess.com SpeedChess 2023,4.8,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C65,Unknown,57
+2023.09.22,chess.com SpeedChess 2023,4.7,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,C77,Unknown,321
+2023.09.22,chess.com SpeedChess 2023,4.6,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,E12,Unknown,125
+2023.09.22,chess.com SpeedChess 2023,4.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C90,Unknown,85
+2023.09.22,chess.com SpeedChess 2023,4.2,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C65,Unknown,63
+2023.09.22,chess.com SpeedChess 2023,4.24,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C72,Unknown,95
+2023.09.22,chess.com SpeedChess 2023,4.22,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C72,Unknown,81
+2023.09.22,chess.com SpeedChess 2023,4.3,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C90,Unknown,126
+2023.09.22,chess.com SpeedChess 2023,4.26,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C46,Unknown,87
+2023.09.22,chess.com SpeedChess 2023,4.5,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C90,Unknown,87
+2023.09.22,chess.com SpeedChess 2023,4.4,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C67,Unknown,48
+2023.09.25,AI Cup Div 1 W,1.1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A15,Unknown,91
+2023.09.25,AI Cup Div 1 W,1.3,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,E91,Unknown,81
+2023.09.25,AI Cup Div 1 W,1.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D00,Unknown,75
+2023.11.21,Titled Tue 21st Nov Early,9,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,A00,Unknown,56
+2023.12.10,CCT Final Playoff 2023,4.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A45,Unknown,61
+2023.12.10,CCT Final Playoff 2023,4.3,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C42,Unknown,101
+2023.12.10,CCT Final Playoff 2023,4.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D06,Unknown,70
+2023.12.19,Titled Tue 19th Dec Early,8,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B00,Unknown,102
+2024.04.23,Titled Tue 23rd Apr Late,8,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B10,Unknown,244
+2024.04.23,Titled Tue 23rd Apr Early,8,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C01,Unknown,178
+2024.05.07,Titled Tue 7th May Late,11,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C65,Unknown,163
+2024.05.18,Casablanca Chess 2024,3.1,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B45,Unknown,70
+2024.05.19,Casablanca Chess 2024,6.2,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B66,Unknown,72
+2024.05.28,12th Norway Armageddon,2.1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C70,Unknown,99
+2024.05.28,12th Norway Chess 2024,2.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C70,Unknown,70
+2024.06.03,12th Norway Armageddon,7.1,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,D35,Unknown,101
+2024.06.03,12th Norway Chess 2024,7.1,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,E25,Unknown,39
+2024.08.06,Titled Tue 6th Aug Late,9,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A06,Unknown,87
+2024.09.10,Titled Tue 10th Sep Late,10,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A07,Unknown,103
+2024.09.17,Titled Tue 17th Sep Late,9,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,A06,Unknown,115
+2024.09.24,Titled Tue 24th Sep Late,9,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,A07,Unknown,78
+2024.10.06,TechM GCL 2024,3.3,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B38,Unknown,114
+2024.10.09,TechM GCL 2024,8.3,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A01,Unknown,95
+2024.10.15,Titled Tue 15th Oct Late,11,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B40,Unknown,194
+2024.10.29,Titled Tue 29th Oct Early,10,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A01,Unknown,116
+2024.11.19,Titled Tue 19th Nov Early,10,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B40,Unknown,52
+2025.01.14,Titled Tue 14th Jan Early,9,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B40,Unknown,164
+2025.02.11,Titled Tue 11th Feb Early,8,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C89,Unknown,127
+2025.02.19,Chessable Masters Winners,4.1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D00,Unknown,93
+2025.02.19,Chessable Masters Winners,4.3,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C60,Unknown,114
+2025.02.19,Chessable Masters Winners,4.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A01,Unknown,204
+2025.02.21,Chessable Masters Winners,5.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A01,Unknown,122
+2025.02.21,Chessable Masters Winners,5.3,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B38,Unknown,19
+2025.02.21,Chessable Masters Winners,5.1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C55,Unknown,81
+2025.02.21,Chessable Masters Winners,5.4,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A01,Unknown,93
+2025.02.25,Titled Tue 25th Feb Late,10,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,A01,Unknown,103
+2025.03.25,Titled Tue 25th Mar Early,11,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,A00,Unknown,74
+2025.04.15,Titled Tue 15th Apr Late,9,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D00,Unknown,87
+2025.05.06,Titled Tue 6th May Early,9,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C89,Unknown,61
+2025.05.13,Titled Tue 13th May Early,8,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A00,Unknown,95
+2025.05.13,Titled Tue 13th May Late,9,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,C01,Unknown,94
+2025.05.21,Chess.com Classic Winners,4.4,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,A05,Unknown,64
+2025.05.21,Chess.com Classic Winners,4.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,A06,Unknown,94
+2025.05.21,Chess.com Classic Winners,4.3,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D06,Unknown,105
+2025.05.21,Chess.com Classic Winners,4.1,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,D06,Unknown,144
+2025.05.27,13th Norway Chess 2025,2.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C77,Unknown,67
+2025.05.27,13th Norway Armageddon,2.2,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,D78,Unknown,87
+2025.06.02,13th Norway Armageddon,7.2,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D15,Unknown,79
+2025.06.02,13th Norway Chess 2025,7.2,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C49,Unknown,41
+2025.06.10,Titled Tue 10th Jun Late,8,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,A20,Unknown,70
+2025.07.31,Esports World Cup 2025,2.1.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,D30,Unknown,86
+2025.07.31,Esports World Cup 2025,2.1.4,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,E06,Unknown,74
+2025.07.31,Esports World Cup 2025,2.1.1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D06,Unknown,95
+2025.07.31,Esports World Cup 2025,2.1.6,"Nakamura,Hi","Carlsen,M",Black,1-0,Hikaru win,Unknown,E06,Unknown,77
+2025.07.31,Esports World Cup 2025,2.1.7,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,E97,Unknown,85
+2025.07.31,Esports World Cup 2025,2.1.5,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C49,Unknown,62
+2025.07.31,Esports World Cup 2025,2.1.3,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E90,Unknown,78
+2025.08.12,Titled Tue 12th Aug Late,8,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,C46,Unknown,107
+2025.08.19,Titled Tue 19th Aug Late,8,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B01,Unknown,132
+2025.08.19,Titled Tue 19th Aug Early,9,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A00,Unknown,115
+2025.09.09,Titled Tue 9th Sep 2025,11,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A45,Unknown,81
+2025.09.23,Titled Tue 23rd Sep 2025,11,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,A20,Unknown,124
+2025.10.21,Titled Tue 21st Oct 2025,11,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C55,Unknown,124
+2025.10.27,Clutch Chess: Champions,5.2,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,A45,Unknown,67
+2025.10.28,Clutch Chess: Champions,11.1,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B07,Unknown,110
+2025.10.28,Clutch Chess: Champions,12.1,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,B27,Unknown,89
+2025.10.29,Clutch Chess: Champions,17.2,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,B27,Unknown,64
+2025.10.29,Clutch Chess: Champions,18.2,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,C46,Unknown,47
+2025.11.04,Titled Tue 4th Nov 2025,7,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,A01,Unknown,80
+2025.11.18,Titled Tue 18th Nov 2025,7,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,C50,Unknown,102
+2025.11.27,2nd 3-0 Thu 27th Nov 2025,8,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B50,Unknown,104
+2025.11.27,1st 3-0 Thu 27th Nov 2025,8,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,E20,Unknown,104
+2025.12.02,Titled Tue 2nd Dec 2025,9,"Nakamura,Hi","Carlsen,M",Black,0-1,Magnus win,Unknown,B97,Unknown,100
+2025.12.16,Titled Tue 16th Dec 2025,10,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,A01,Unknown,65
+2025.12.23,Titled Tue 23rd Dec 2025,10,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C47,Unknown,118
+2026.01.06,Titled Tue 6th Jan 2026,9,"Carlsen,M","Nakamura,Hi",White,0-1,Hikaru win,Unknown,B30,Unknown,176
+2026.01.29,1st 3-0 Thu 29th Jan 2026,7,"Carlsen,M","Nakamura,Hi",White,1-0,Magnus win,Unknown,D37,Unknown,65
+2026.01.29,2nd 3-0 Thu 29th Jan 2026,8,"Nakamura,Hi","Carlsen,M",Black,1/2-1/2,Draw,Unknown,B40,Unknown,96
+2026.06.25,1st 3-0 Thu 25th Jun 2026,10,"Carlsen,M","Nakamura,Hi",White,1/2-1/2,Draw,Unknown,C25,Unknown,125

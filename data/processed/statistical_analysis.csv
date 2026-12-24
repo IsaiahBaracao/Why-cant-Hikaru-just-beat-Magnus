@@ -1,0 +1,4 @@
+group,total_games,magnus_wins,hikaru_wins,draws,magnus_score_percentage,score_ci_lower,score_ci_upper,decisive_games,magnus_decisive_win_rate,decisive_ci_lower,decisive_ci_upper,binomial_p_value
+Overall,412,145,83,184,57.52,53.88,61.04,228,63.6,57.17,69.57,4.843544745277232e-05
+White,213,92,35,86,63.38,58.45,68.31,127,72.44,64.1,79.47,4.3609050114827164e-07
+Black,199,53,48,98,51.26,46.23,56.28,101,52.48,42.82,61.94,0.6908264239959594

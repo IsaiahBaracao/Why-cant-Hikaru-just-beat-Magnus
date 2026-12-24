@@ -1,0 +1,413 @@
+date,event,white,black,result,magnus_color,magnus_elo,hikaru_elo,elo_difference
+2005.07.17,GM,"Nakamura,H","Carlsen,M",1/2-1/2,Black,2528,2660,-132
+2005.07.23,GM,"Carlsen,M","Nakamura,H",1/2-1/2,White,2528,2660,-132
+2008.10.26,Trophee CCAS GpB,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2786,2704,82
+2009.01.03,Aker CC Rapid,"Carlsen,M","Nakamura,Hi",0-1,White,2776,2699,77
+2009.01.04,Aker CC Blitz,"Nakamura,Hi","Carlsen,M",0-1,Black,2776,2699,77
+2009.01.04,Aker CC Rapid,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2776,2699,77
+2009.11.28,BNbank Blitz KO,"Carlsen,M","Nakamura,Hi",0-1,White,2801,2715,86
+2009.11.28,BNbank Blitz KO,"Nakamura,Hi","Carlsen,M",0-1,Black,2801,2715,86
+2009.11.28,BNbank Blitz KO,"Carlsen,M","Nakamura,Hi",0-1,White,2801,2715,86
+2009.11.28,BNbank Blitz KO,"Nakamura,Hi","Carlsen,M",1-0,Black,2801,2715,86
+2009.12.12,Chess Classic,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2801,2715,86
+2010.01.21,Corus A,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2810,2708,102
+2010.11.16,VI World Blitz,"Nakamura,Hi","Carlsen,M",0-1,Black,2802,2741,61
+2010.11.17,VI World Blitz,"Carlsen,M","Nakamura,Hi",0-1,White,2802,2741,61
+2010.12.11,2nd London Chess Classic,"Carlsen,M","Nakamura,Hi",1-0,White,2802,2741,61
+2011.01.23,73rd Tata Steel GMA,"Carlsen,M","Nakamura,Hi",1-0,White,2814,2751,63
+2011.03.12,20th Amber Blindfold,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2815,2774,41
+2011.03.12,20th Amber Rapid,"Carlsen,M","Nakamura,Hi",1-0,White,2815,2774,41
+2011.06.11,5th Kings Tournament,"Carlsen,M","Nakamura,Hi",1-0,White,2815,2774,41
+2011.06.17,5th Kings Tournament,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2815,2774,41
+2011.09.30,4th Final Masters,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2823,2753,70
+2011.10.11,4th Final Masters,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2823,2753,70
+2011.11.25,6th Tal Memorial,"Nakamura,Hi","Carlsen,M",0-1,Black,2826,2758,68
+2011.12.05,3rd London Chess Classic,"Carlsen,M","Nakamura,Hi",1-0,White,2826,2758,68
+2012.01.25,74th Tata Steel GMA,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2835,2759,76
+2012.06.07,7th Tal Mem Blitz,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2835,2775,60
+2012.06.16,7th Mikhail Tal Memorial,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2835,2775,60
+2012.07.23,45th Biel GM,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2837,2778,59
+2012.07.28,45th Biel GM,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2837,2778,59
+2012.12.08,4th London Chess Classic,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2848,2760,88
+2013.01.26,75th Tata Steel GpA,"Carlsen,M","Nakamura,Hi",1-0,White,2861,2769,92
+2013.05.07,Norway Supreme Masters Blitz 2013,"Carlsen,M","Nakamura,Hi",1-0,White,2868,2775,93
+2013.05.10,Supreme Masters 2013,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2868,2775,93
+2013.06.12,8th Tal Mem Blitz,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2864,2784,80
+2013.06.22,8th Tal Memorial,"Carlsen,M","Nakamura,Hi",1-0,White,2864,2784,80
+2013.09.11,Sinquefield Cup 2013,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2862,2772,90
+2013.09.14,Sinquefield Cup 2013,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2862,2772,90
+2014.01.29,Zurich CC Blitz 2014,"Nakamura,Hi","Carlsen,M",0-1,Black,2872,2789,83
+2014.02.01,Zurich Chess Challenge 2014,"Nakamura,Hi","Carlsen,M",0-1,Black,2872,2789,83
+2014.02.04,Zurich CC Rapid 2014,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2872,2776,96
+2014.04.21,Vugar Gashimov Mem 2014,"Carlsen,M","Nakamura,Hi",1-0,White,2881,2772,109
+2014.04.27,Vugar Gashimov Mem 2014,"Nakamura,Hi","Carlsen,M",0-1,Black,2881,2772,109
+2014.06.19,FIDE World Blitz 2014,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2881,2775,106
+2014.08.28,2nd Sinquefield Cup 2014,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2877,2787,90
+2014.09.03,2nd Sinquefield Cup 2014,"Carlsen,M","Nakamura,Hi",1-0,White,2877,2787,90
+2015.06.15,3rd Norway Blitz 2015,"Carlsen,M","Nakamura,Hi",1-0,White,2876,2802,74
+2015.06.22,3rd Norway Chess 2015,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2876,2802,74
+2015.08.31,3rd Sinquefield Cup 2015,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2853,2814,39
+2015.12.11,7th London Classic 2015,"Carlsen,M","Nakamura,Hi",1-0,White,2834,2793,41
+2016.06.09,GCT Rapid Paris 2016,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2855,2787,68
+2016.06.11,GCT Blitz Paris 2016,"Nakamura,Hi","Carlsen,M",0-1,Black,2855,2787,68
+2016.06.12,GCT Blitz Paris 2016,"Carlsen,M","Nakamura,Hi",1-0,White,2855,2787,68
+2016.06.17,GCT Rapid YourNextMove,"Nakamura,Hi","Carlsen,M",1-0,Black,2855,2787,68
+2016.06.19,GCT Blitz YourNextMove,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2855,2787,68
+2016.06.20,GCT Blitz YourNextMove,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2855,2787,68
+2016.07.13,9th Masters Final 2016,"Carlsen,M","Nakamura,Hi",0-1,White,2855,2787,68
+2016.07.19,9th Masters Final 2016,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2855,2787,68
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,"Carlsen,M","Nakamura,Hi",1-0,White,2853,2787,66
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,"Nakamura,Hi","Carlsen,M",0-1,Black,2853,2787,66
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2853,2787,66
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,"Nakamura,Hi","Carlsen,M",0-1,Black,2853,2787,66
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,"Carlsen,M","Nakamura,Hi",0-1,White,2853,2787,66
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,"Nakamura,Hi","Carlsen,M",0-1,Black,2853,2787,66
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,"Carlsen,M","Nakamura,Hi",0-1,White,2853,2787,66
+2016.10.27,chess.com Blitz Final 5m+2spm 2016,"Nakamura,Hi","Carlsen,M",0-1,Black,2853,2787,66
+2016.10.27,chess.com Blitz Final 3m+2spm 2016,"Nakamura,Hi","Carlsen,M",0-1,Black,2853,2787,66
+2016.10.27,chess.com Blitz Final 3m+2spm 2016,"Carlsen,M","Nakamura,Hi",1-0,White,2853,2787,66
+2016.10.27,chess.com Blitz Final 3m+2spm 2016,"Nakamura,Hi","Carlsen,M",0-1,Black,2853,2787,66
+2016.10.27,chess.com Blitz Final 3m+2spm 2016,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2853,2787,66
+2016.10.27,chess.com Blitz Final 3m+2spm 2016,"Nakamura,Hi","Carlsen,M",1-0,Black,2853,2787,66
+2016.10.27,chess.com Blitz Final 3m+2spm 2016,"Carlsen,M","Nakamura,Hi",1-0,White,2853,2787,66
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,"Carlsen,M","Nakamura,Hi",1-0,White,2853,2787,66
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,"Nakamura,Hi","Carlsen,M",1-0,Black,2853,2787,66
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,"Carlsen,M","Nakamura,Hi",1-0,White,2853,2787,66
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,"Nakamura,Hi","Carlsen,M",1-0,Black,2853,2787,66
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,"Carlsen,M","Nakamura,Hi",1-0,White,2853,2787,66
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,"Nakamura,Hi","Carlsen,M",1-0,Black,2853,2787,66
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2853,2787,66
+2016.10.27,chess.com Blitz Final 1m+1spm 2016,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2853,2787,66
+2016.12.30,World Blitz 2016,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2840,2779,61
+2017.06.05,5th Norway Blitz 2017,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2832,2785,47
+2017.06.08,5th Norway Chess 2017,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2832,2785,47
+2017.06.22,GCT Rapid Paris 2017,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2832,2785,47
+2017.06.24,GCT Blitz Paris 2017,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2832,2785,47
+2017.06.25,GCT Blitz Paris 2017,"Nakamura,Hi","Carlsen,M",1-0,Black,2832,2785,47
+2017.08.08,5th Sinquefield Cup 2017,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2822,2792,30
+2017.10.01,chess.com IoM Masters,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2827,2781,46
+2017.12.08,9th London Classic 2017,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2837,2781,56
+2018.01.03,chess.com Speed 1m+1spm 2017,"Nakamura,Hi","Carlsen,M",0-1,Black,2832,2786,46
+2018.01.03,chess.com Speed 3m+2spm 2017,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2832,2786,46
+2018.01.03,chess.com Speed 1m+1spm 2017,"Carlsen,M","Nakamura,Hi",1-0,White,2832,2786,46
+2018.01.03,chess.com Speed 1m+1spm 2017,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2832,2786,46
+2018.01.03,chess.com Speed 1m+1spm 2017,"Carlsen,M","Nakamura,Hi",1-0,White,2832,2786,46
+2018.01.03,chess.com Speed 3m+2spm 2017,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2832,2786,46
+2018.01.03,chess.com Speed 3m+2spm 2017,"Carlsen,M","Nakamura,Hi",1-0,White,2832,2786,46
+2018.01.03,chess.com Speed 3m+2spm 2017,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2832,2786,46
+2018.01.03,chess.com Speed 3m+2spm 2017,"Nakamura,Hi","Carlsen,M",0-1,Black,2832,2786,46
+2018.01.03,chess.com Speed 3m+2spm 2017,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2832,2786,46
+2018.01.03,chess.com Speed 5m+2spm 2017,"Carlsen,M","Nakamura,Hi",1-0,White,2832,2786,46
+2018.01.03,chess.com Speed 5m+2spm 2017,"Nakamura,Hi","Carlsen,M",0-1,Black,2832,2786,46
+2018.01.03,chess.com Speed 1m+1spm 2017,"Carlsen,M","Nakamura,Hi",1-0,White,2832,2786,46
+2018.01.03,chess.com Speed 1m+1spm 2017,"Nakamura,Hi","Carlsen,M",1-0,Black,2832,2786,46
+2018.01.03,chess.com Speed 1m+1spm 2017,"Carlsen,M","Nakamura,Hi",1-0,White,2832,2786,46
+2018.01.03,chess.com Speed 5m+2spm 2017,"Nakamura,Hi","Carlsen,M",0-1,Black,2832,2786,46
+2018.01.03,chess.com Speed 5m+2spm 2017,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2832,2786,46
+2018.01.03,chess.com Speed 5m+2spm 2017,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2832,2786,46
+2018.01.03,chess.com Speed 1m+1spm 2017,"Nakamura,Hi","Carlsen,M",0-1,Black,2832,2786,46
+2018.01.03,chess.com Speed 1m+1spm 2017,"Carlsen,M","Nakamura,Hi",1-0,White,2832,2786,46
+2018.01.03,chess.com Speed 5m+2spm 2017,"Carlsen,M","Nakamura,Hi",1-0,White,2832,2786,46
+2018.01.03,chess.com Speed 5m+2spm 2017,"Nakamura,Hi","Carlsen,M",1-0,Black,2832,2786,46
+2018.01.03,chess.com Speed 3m+2spm 2017,"Carlsen,M","Nakamura,Hi",0-1,White,2832,2786,46
+2018.01.03,chess.com Speed 5m+2spm 2017,"Nakamura,Hi","Carlsen,M",0-1,Black,2832,2786,46
+2018.05.27,6th Norway Blitz 2018,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2843,2769,74
+2018.06.01,6th Norway Chess 2018,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2843,2769,74
+2018.08.27,6th Sinquefield Cup 2018,"Carlsen,M","Nakamura,Hi",1-0,White,2842,2777,65
+2018.12.28,World Rapid 2018,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2835,2746,89
+2018.12.30,World Blitz 2018,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2835,2746,89
+2019.05.08,Cote d'Ivoire Rapid 2019,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2861,2761,100
+2019.05.11,Cote d'Ivoire Blitz 2019,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2861,2761,100
+2019.05.12,Cote d'Ivoire Blitz 2019,"Nakamura,Hi","Carlsen,M",0-1,Black,2861,2761,100
+2019.07.01,Croatia GCT 2019,"Carlsen,M","Nakamura,Hi",1-0,White,2875,2754,121
+2019.08.23,7th Sinquefield Cup 2019,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2882,2743,139
+2019.11.23,Tata Steel India Rapid,"Carlsen,M","Nakamura,Hi",1-0,White,2870,2741,129
+2019.11.25,Tata Steel India Blitz,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2870,2741,129
+2019.11.26,Tata Steel India Blitz,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2870,2741,129
+2019.12.28,World Rapid 2019,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2872,2736,136
+2019.12.29,World Blitz 2019,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2872,2736,136
+2019.12.30,World Blitz TB 2019,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2872,2736,136
+2019.12.30,World Blitz TB 2019,"Carlsen,M","Nakamura,Hi",1-0,White,2872,2736,136
+2020.04.18,Carlsen Inv Prelim,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.04.18,Carlsen Inv Prelim,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.04.18,Carlsen Inv Prelim,"Nakamura,Hi","Carlsen,M",0-1,Black,2863,2736,127
+2020.04.18,Carlsen Inv Prelim,"Nakamura,Hi","Carlsen,M",1-0,Black,2863,2736,127
+2020.04.18,Carlsen Inv Prelim,"Nakamura,Hi","Carlsen,M",1-0,Black,2863,2736,127
+2020.05.03,Carlsen Inv Final 4,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.05.03,Carlsen Inv Final 4,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.05.03,Carlsen Inv Final 4,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2863,2736,127
+2020.05.03,Carlsen Inv Final 4,"Nakamura,Hi","Carlsen,M",1-0,Black,2863,2736,127
+2020.05.19,Lindores Abbey Prelim,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.05.28,Lindores Abbey Final 8,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.05.28,Lindores Abbey Final 8,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.05.28,Lindores Abbey Final 8,"Nakamura,Hi","Carlsen,M",0-1,Black,2863,2736,127
+2020.05.29,Lindores Abbey Final 8,"Nakamura,Hi","Carlsen,M",1-0,Black,2863,2736,127
+2020.05.29,Lindores Abbey Final 8,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.05.29,Lindores Abbey Final 8,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.05.29,Lindores Abbey Final 8,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2863,2736,127
+2020.05.30,Lindores Abbey Final 8,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2863,2736,127
+2020.05.30,Lindores Abbey Final 8,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.05.30,Lindores Abbey Final 8,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.05.30,Lindores Abbey Final 8,"Nakamura,Hi","Carlsen,M",1-0,Black,2863,2736,127
+2020.05.30,Lindores Abbey Final 8,"Carlsen,M","Nakamura,Hi",0-1,White,2863,2736,127
+2020.06.20,Chessable Masters GpA,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2863,2736,127
+2020.06.22,Chessable Masters GpA,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.08.14,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2863,2736,127
+2020.08.14,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",0-1,White,2863,2736,127
+2020.08.14,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2863,2736,127
+2020.08.14,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.08.15,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.08.15,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",0-1,Black,2863,2736,127
+2020.08.15,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",0-1,White,2863,2736,127
+2020.08.15,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.08.16,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.08.16,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",0-1,Black,2863,2736,127
+2020.08.16,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",1-0,Black,2863,2736,127
+2020.08.16,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.08.16,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",1-0,Black,2863,2736,127
+2020.08.16,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.08.17,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.08.17,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2863,2736,127
+2020.08.17,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.08.17,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2863,2736,127
+2020.08.18,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.08.18,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",0-1,Black,2863,2736,127
+2020.08.18,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.08.18,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2863,2736,127
+2020.08.18,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",0-1,White,2863,2736,127
+2020.08.18,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2863,2736,127
+2020.08.18,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",0-1,White,2863,2736,127
+2020.08.19,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.08.19,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2863,2736,127
+2020.08.19,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",0-1,Black,2863,2736,127
+2020.08.20,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.08.20,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2863,2736,127
+2020.08.20,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",0-1,Black,2863,2736,127
+2020.08.20,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2863,2736,127
+2020.08.20,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",1-0,Black,2863,2736,127
+2020.08.20,Carlsen Tour Final 2020,"Nakamura,Hi","Carlsen,M",1-0,Black,2863,2736,127
+2020.08.20,Carlsen Tour Final 2020,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.09.15,Saint Louis Rapid 2020,"Nakamura,Hi","Carlsen,M",0-1,Black,2863,2736,127
+2020.09.18,Saint Louis Blitz 2020,"Carlsen,M","Nakamura,Hi",1-0,White,2863,2736,127
+2020.09.19,Saint Louis Blitz 2020,"Nakamura,Hi","Carlsen,M",1-0,Black,2863,2736,127
+2020.11.24,Skilling Open Prelim,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2862,2736,126
+2020.12.28,Airthings Masters Prelim,"Carlsen,M","Nakamura,Hi",1-0,White,2862,2736,126
+2021.02.07,Opera Euro Rapid Prelim,"Carlsen,M","Nakamura,Hi",1-0,White,2862,2736,126
+2021.03.15,Magnus Carlsen Inv Prelim,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2847,2736,111
+2021.04.25,NIC Classic Prelim 2021,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2847,2736,111
+2021.05.01,NIC Classic KO 2021,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2847,2736,111
+2021.05.01,NIC Classic KO 2021,"Carlsen,M","Nakamura,Hi",1-0,White,2847,2736,111
+2021.05.01,NIC Classic KO 2021,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2847,2736,111
+2021.05.01,NIC Classic KO 2021,"Nakamura,Hi","Carlsen,M",0-1,Black,2847,2736,111
+2021.05.02,NIC Classic KO 2021,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2847,2736,111
+2021.05.02,NIC Classic KO 2021,"Nakamura,Hi","Carlsen,M",0-1,Black,2847,2736,111
+2021.05.02,NIC Classic KO 2021,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2847,2736,111
+2021.05.02,NIC Classic KO 2021,"Nakamura,Hi","Carlsen,M",1-0,Black,2847,2736,111
+2021.05.25,FTX Crypto Cup Prelim,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2847,2736,111
+2021.05.26,FTX Crypto Cup KO 2021,"Carlsen,M","Nakamura,Hi",1-0,White,2847,2736,111
+2021.05.26,FTX Crypto Cup KO 2021,"Nakamura,Hi","Carlsen,M",1-0,Black,2847,2736,111
+2021.05.26,FTX Crypto Cup KO 2021,"Nakamura,Hi","Carlsen,M",1-0,Black,2847,2736,111
+2021.05.26,FTX Crypto Cup KO 2021,"Carlsen,M","Nakamura,Hi",1-0,White,2847,2736,111
+2021.05.27,FTX Crypto Cup KO 2021,"Nakamura,Hi","Carlsen,M",0-1,Black,2847,2736,111
+2021.05.27,FTX Crypto Cup KO 2021,"Carlsen,M","Nakamura,Hi",0-1,White,2847,2736,111
+2021.05.27,FTX Crypto Cup KO 2021,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2847,2736,111
+2021.05.27,FTX Crypto Cup KO 2021,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2847,2736,111
+2021.05.27,FTX Crypto Cup KO 2021,"Carlsen,M","Nakamura,Hi",1-0,White,2847,2736,111
+2021.05.27,FTX Crypto Cup KO 2021,"Nakamura,Hi","Carlsen,M",0-1,Black,2847,2736,111
+2021.09.29,Meltwater Tour Final 2021,"Carlsen,M","Nakamura,Hi",1-0,White,2855,2736,119
+2021.09.29,Meltwater Tour Final 2021,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2855,2736,119
+2021.09.29,Meltwater Tour Final 2021,"Carlsen,M","Nakamura,Hi",1-0,White,2855,2736,119
+2021.12.28,World Rapid 2021,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2856,2736,120
+2022.09.27,Titled Tue 27th Sep Early,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2861,2768,93
+2022.09.27,Titled Tue 27th Sep Late,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2861,2768,93
+2022.10.11,Titled Tue 11th Oct Early,"Nakamura,Hi","Carlsen,M",1-0,Black,2856,2768,88
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",1-0,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",0-1,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",0-1,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",1-0,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",0-1,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",0-1,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",1-0,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",1-0,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",1-0,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",1-0,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",1-0,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",1-0,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",0-1,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",0-1,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",1-0,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",1-0,Black,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2859,2768,91
+2022.12.18,chess.com SpeedChess 2022,"Nakamura,Hi","Carlsen,M",1-0,Black,2859,2768,91
+2022.12.20,Titled Tue 20th Dec Late,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2859,2768,91
+2022.12.29,World Blitz 2022,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2859,2768,91
+2023.01.03,Titled Tue 3rd Jan Early,"Nakamura,Hi","Carlsen,M",1-0,Black,2859,2768,91
+2023.01.24,Titled Tue 24th Jan Late,"Nakamura,Hi","Carlsen,M",1-0,Black,2859,2768,91
+2023.02.08,Airthings Masters Div 1 W,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2852,2768,84
+2023.02.08,Airthings Masters Div 1 W,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2852,2768,84
+2023.02.08,Airthings Masters Div 1 W,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2852,2768,84
+2023.02.08,Airthings Masters Div 1 W,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2852,2768,84
+2023.02.08,Airthings Masters Div 1 W,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2852,2768,84
+2023.02.10,Airthings Masters Div 1 W,"Carlsen,M","Nakamura,Hi",1-0,White,2852,2768,84
+2023.02.10,Airthings Masters Div 1 W,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2852,2768,84
+2023.02.10,Airthings Masters Div 1 W,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2852,2768,84
+2023.02.10,Airthings Masters Div 1 W,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2852,2768,84
+2023.02.28,Titled Tue 28th Feb Early,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2852,2768,84
+2023.04.06,Chessable Masters Div 1 L,"Carlsen,M","Nakamura,Hi",0-1,White,2853,2775,78
+2023.04.06,Chessable Masters Div 1 L,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2853,2775,78
+2023.04.06,Chessable Masters Div 1 L,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2853,2775,78
+2023.05.09,Titled Tue 9th May Early,"Nakamura,Hi","Carlsen,M",0-1,Black,2853,2775,78
+2023.05.09,Titled Tue 9th May Late,"Nakamura,Hi","Carlsen,M",1-0,Black,2853,2775,78
+2023.05.29,11th Norway Blitz 2023,"Nakamura,Hi","Carlsen,M",0-1,Black,2853,2775,78
+2023.06.01,11th Norway Armageddon,"Nakamura,Hi","Carlsen,M",0-1,Black,2853,2775,78
+2023.06.01,11th Norway Chess 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2853,2775,78
+2023.07.04,Titled Tue 4th Jul Late,"Nakamura,Hi","Carlsen,M",0-1,Black,2835,2787,48
+2023.07.11,Titled Tue 11th Jul Late,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",0-1,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",0-1,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",0-1,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",0-1,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",0-1,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",0-1,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",0-1,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2835,2787,48
+2023.07.21,Bullet Chess Winners 2023,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2835,2787,48
+2023.08.23,chess.com SpeedChess Q2Sw,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2835,2787,48
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",0-1,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",0-1,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",0-1,White,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",0-1,White,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",1-0,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2839,2780,59
+2023.09.22,chess.com SpeedChess 2023,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2839,2780,59
+2023.09.25,AI Cup Div 1 W,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2780,59
+2023.09.25,AI Cup Div 1 W,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2780,59
+2023.09.25,AI Cup Div 1 W,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2839,2780,59
+2023.11.21,Titled Tue 21st Nov Early,"Nakamura,Hi","Carlsen,M",0-1,Black,2829,2778,51
+2023.12.10,CCT Final Playoff 2023,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2830,2788,42
+2023.12.10,CCT Final Playoff 2023,"Carlsen,M","Nakamura,Hi",1-0,White,2830,2788,42
+2023.12.10,CCT Final Playoff 2023,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2830,2788,42
+2023.12.19,Titled Tue 19th Dec Early,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2830,2788,42
+2024.04.23,Titled Tue 23rd Apr Late,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2830,2789,41
+2024.04.23,Titled Tue 23rd Apr Early,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2830,2789,41
+2024.05.07,Titled Tue 7th May Late,"Carlsen,M","Nakamura,Hi",1-0,White,2830,2795,35
+2024.05.18,Casablanca Chess 2024,"Nakamura,Hi","Carlsen,M",0-1,Black,2830,2795,35
+2024.05.19,Casablanca Chess 2024,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2830,2795,35
+2024.05.28,12th Norway Armageddon,"Carlsen,M","Nakamura,Hi",1-0,White,2830,2794,36
+2024.05.28,12th Norway Chess 2024,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2830,2794,36
+2024.06.03,12th Norway Armageddon,"Nakamura,Hi","Carlsen,M",1-0,Black,2830,2794,36
+2024.06.03,12th Norway Chess 2024,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2830,2794,36
+2024.08.06,Titled Tue 6th Aug Late,"Carlsen,M","Nakamura,Hi",1-0,White,2832,2802,30
+2024.09.10,Titled Tue 10th Sep Late,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2832,2802,30
+2024.09.17,Titled Tue 17th Sep Late,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2832,2802,30
+2024.09.24,Titled Tue 24th Sep Late,"Carlsen,M","Nakamura,Hi",0-1,White,2832,2802,30
+2024.10.06,TechM GCL 2024,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2831,2802,29
+2024.10.09,TechM GCL 2024,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2831,2802,29
+2024.10.15,Titled Tue 15th Oct Late,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2831,2802,29
+2024.10.29,Titled Tue 29th Oct Early,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2831,2802,29
+2024.11.19,Titled Tue 19th Nov Early,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2831,2802,29
+2025.01.14,Titled Tue 14th Jan Early,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2831,2802,29
+2025.02.11,Titled Tue 11th Feb Early,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2833,2802,31
+2025.02.19,Chessable Masters Winners,"Carlsen,M","Nakamura,Hi",1-0,White,2833,2802,31
+2025.02.19,Chessable Masters Winners,"Carlsen,M","Nakamura,Hi",1-0,White,2833,2802,31
+2025.02.19,Chessable Masters Winners,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2833,2802,31
+2025.02.21,Chessable Masters Winners,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2833,2802,31
+2025.02.21,Chessable Masters Winners,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2833,2802,31
+2025.02.21,Chessable Masters Winners,"Carlsen,M","Nakamura,Hi",1-0,White,2833,2802,31
+2025.02.21,Chessable Masters Winners,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2833,2802,31
+2025.02.25,Titled Tue 25th Feb Late,"Nakamura,Hi","Carlsen,M",1-0,Black,2833,2802,31
+2025.03.25,Titled Tue 25th Mar Early,"Carlsen,M","Nakamura,Hi",0-1,White,2833,2802,31
+2025.04.15,Titled Tue 15th Apr Late,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2837,2804,33
+2025.05.06,Titled Tue 6th May Early,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2837,2804,33
+2025.05.13,Titled Tue 13th May Early,"Carlsen,M","Nakamura,Hi",1-0,White,2837,2804,33
+2025.05.13,Titled Tue 13th May Late,"Nakamura,Hi","Carlsen,M",0-1,Black,2837,2804,33
+2025.05.21,Chess.com Classic Winners,"Nakamura,Hi","Carlsen,M",0-1,Black,2837,2804,33
+2025.05.21,Chess.com Classic Winners,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2837,2804,33
+2025.05.21,Chess.com Classic Winners,"Carlsen,M","Nakamura,Hi",1-0,White,2837,2804,33
+2025.05.21,Chess.com Classic Winners,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2837,2804,33
+2025.05.27,13th Norway Chess 2025,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2837,2804,33
+2025.05.27,13th Norway Armageddon,"Nakamura,Hi","Carlsen,M",1-0,Black,2837,2804,33
+2025.06.02,13th Norway Armageddon,"Carlsen,M","Nakamura,Hi",1-0,White,2837,2804,33
+2025.06.02,13th Norway Chess 2025,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2837,2804,33
+2025.06.10,Titled Tue 10th Jun Late,"Carlsen,M","Nakamura,Hi",0-1,White,2837,2804,33
+2025.07.31,Esports World Cup 2025,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2839,2807,32
+2025.07.31,Esports World Cup 2025,"Nakamura,Hi","Carlsen,M",0-1,Black,2839,2807,32
+2025.07.31,Esports World Cup 2025,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2807,32
+2025.07.31,Esports World Cup 2025,"Nakamura,Hi","Carlsen,M",1-0,Black,2839,2807,32
+2025.07.31,Esports World Cup 2025,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2807,32
+2025.07.31,Esports World Cup 2025,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2839,2807,32
+2025.07.31,Esports World Cup 2025,"Carlsen,M","Nakamura,Hi",0-1,White,2839,2807,32
+2025.08.12,Titled Tue 12th Aug Late,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2807,32
+2025.08.19,Titled Tue 19th Aug Late,"Nakamura,Hi","Carlsen,M",0-1,Black,2839,2807,32
+2025.08.19,Titled Tue 19th Aug Early,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2807,32
+2025.09.09,Titled Tue 9th Sep 2025,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2807,32
+2025.09.23,Titled Tue 23rd Sep 2025,"Carlsen,M","Nakamura,Hi",0-1,White,2839,2807,32
+2025.10.21,Titled Tue 21st Oct 2025,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2839,2816,23
+2025.10.27,Clutch Chess: Champions,"Carlsen,M","Nakamura,Hi",0-1,White,2839,2816,23
+2025.10.28,Clutch Chess: Champions,"Nakamura,Hi","Carlsen,M",0-1,Black,2839,2816,23
+2025.10.28,Clutch Chess: Champions,"Carlsen,M","Nakamura,Hi",1-0,White,2839,2816,23
+2025.10.29,Clutch Chess: Champions,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2839,2816,23
+2025.10.29,Clutch Chess: Champions,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2839,2816,23
+2025.11.04,Titled Tue 4th Nov 2025,"Carlsen,M","Nakamura,Hi",0-1,White,2839,2813,26
+2025.11.18,Titled Tue 18th Nov 2025,"Carlsen,M","Nakamura,Hi",0-1,White,2839,2813,26
+2025.11.27,2nd 3-0 Thu 27th Nov 2025,"Nakamura,Hi","Carlsen,M",0-1,Black,2839,2813,26
+2025.11.27,1st 3-0 Thu 27th Nov 2025,"Carlsen,M","Nakamura,Hi",0-1,White,2839,2813,26
+2025.12.02,Titled Tue 2nd Dec 2025,"Nakamura,Hi","Carlsen,M",0-1,Black,2839,2813,26
+2025.12.16,Titled Tue 16th Dec 2025,"Carlsen,M","Nakamura,Hi",1-0,White,2840,2810,30
+2025.12.23,Titled Tue 23rd Dec 2025,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2840,2810,30
+2026.01.06,Titled Tue 6th Jan 2026,"Carlsen,M","Nakamura,Hi",0-1,White,2840,2810,30
+2026.01.29,1st 3-0 Thu 29th Jan 2026,"Carlsen,M","Nakamura,Hi",1-0,White,2840,2810,30
+2026.01.29,2nd 3-0 Thu 29th Jan 2026,"Nakamura,Hi","Carlsen,M",1/2-1/2,Black,2840,2810,30
+2026.06.25,1st 3-0 Thu 25th Jun 2026,"Carlsen,M","Nakamura,Hi",1/2-1/2,White,2841,2792,49

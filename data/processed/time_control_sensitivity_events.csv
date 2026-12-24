@@ -1,0 +1,197 @@
+event,games,magnus_score_percent,analysis_group
+11th Norway Blitz 2023,1,100.0,Blitz (strict)
+3rd Norway Blitz 2015,1,100.0,Blitz (strict)
+5th Norway Blitz 2017,1,50.0,Blitz (strict)
+6th Norway Blitz 2018,1,50.0,Blitz (strict)
+7th Tal Mem Blitz,1,50.0,Blitz (strict)
+8th Tal Mem Blitz,1,50.0,Blitz (strict)
+Aker CC Blitz,1,100.0,Blitz (strict)
+BNbank Blitz KO,4,25.0,Blitz (strict)
+Cote d'Ivoire Blitz 2019,2,75.0,Blitz (strict)
+FIDE World Blitz 2014,1,50.0,Blitz (strict)
+GCT Blitz Paris 2016,2,100.0,Blitz (strict)
+GCT Blitz Paris 2017,2,25.0,Blitz (strict)
+GCT Blitz YourNextMove,2,50.0,Blitz (strict)
+Norway Supreme Masters Blitz 2013,1,100.0,Blitz (strict)
+Saint Louis Blitz 2020,2,50.0,Blitz (strict)
+Tata Steel India Blitz,2,50.0,Blitz (strict)
+VI World Blitz,2,50.0,Blitz (strict)
+World Blitz 2016,1,50.0,Blitz (strict)
+World Blitz 2018,1,50.0,Blitz (strict)
+World Blitz 2019,1,50.0,Blitz (strict)
+World Blitz 2022,1,50.0,Blitz (strict)
+World Blitz TB 2019,2,75.0,Blitz (strict)
+Zurich CC Blitz 2014,1,100.0,Blitz (strict)
+Bullet Chess Winners 2023,32,46.88,Bullet (strict)
+20th Amber Rapid,1,100.0,Rapid (strict)
+Aker CC Rapid,2,25.0,Rapid (strict)
+Cote d'Ivoire Rapid 2019,1,50.0,Rapid (strict)
+GCT Rapid Paris 2016,1,50.0,Rapid (strict)
+GCT Rapid Paris 2017,1,50.0,Rapid (strict)
+GCT Rapid YourNextMove,1,0.0,Rapid (strict)
+Opera Euro Rapid Prelim,1,100.0,Rapid (strict)
+Saint Louis Rapid 2020,1,100.0,Rapid (strict)
+Tata Steel India Rapid,1,100.0,Rapid (strict)
+World Rapid 2018,1,50.0,Rapid (strict)
+World Rapid 2019,1,50.0,Rapid (strict)
+World Rapid 2021,1,50.0,Rapid (strict)
+Zurich CC Rapid 2014,1,50.0,Rapid (strict)
+11th Norway Blitz 2023,1,100.0,Blitz (inclusive)
+3rd Norway Blitz 2015,1,100.0,Blitz (inclusive)
+5th Norway Blitz 2017,1,50.0,Blitz (inclusive)
+6th Norway Blitz 2018,1,50.0,Blitz (inclusive)
+7th Tal Mem Blitz,1,50.0,Blitz (inclusive)
+8th Tal Mem Blitz,1,50.0,Blitz (inclusive)
+Aker CC Blitz,1,100.0,Blitz (inclusive)
+BNbank Blitz KO,4,25.0,Blitz (inclusive)
+Cote d'Ivoire Blitz 2019,2,75.0,Blitz (inclusive)
+FIDE World Blitz 2014,1,50.0,Blitz (inclusive)
+GCT Blitz Paris 2016,2,100.0,Blitz (inclusive)
+GCT Blitz Paris 2017,2,25.0,Blitz (inclusive)
+GCT Blitz YourNextMove,2,50.0,Blitz (inclusive)
+Norway Supreme Masters Blitz 2013,1,100.0,Blitz (inclusive)
+Saint Louis Blitz 2020,2,50.0,Blitz (inclusive)
+Tata Steel India Blitz,2,50.0,Blitz (inclusive)
+Titled Tue 10th Jun Late,1,0.0,Blitz (inclusive)
+Titled Tue 10th Sep Late,1,50.0,Blitz (inclusive)
+Titled Tue 11th Feb Early,1,50.0,Blitz (inclusive)
+Titled Tue 11th Jul Late,1,50.0,Blitz (inclusive)
+Titled Tue 11th Oct Early,1,0.0,Blitz (inclusive)
+Titled Tue 12th Aug Late,1,100.0,Blitz (inclusive)
+Titled Tue 13th May Early,1,100.0,Blitz (inclusive)
+Titled Tue 13th May Late,1,100.0,Blitz (inclusive)
+Titled Tue 14th Jan Early,1,50.0,Blitz (inclusive)
+Titled Tue 15th Apr Late,1,50.0,Blitz (inclusive)
+Titled Tue 15th Oct Late,1,50.0,Blitz (inclusive)
+Titled Tue 16th Dec 2025,1,100.0,Blitz (inclusive)
+Titled Tue 17th Sep Late,1,50.0,Blitz (inclusive)
+Titled Tue 18th Nov 2025,1,0.0,Blitz (inclusive)
+Titled Tue 19th Aug Early,1,100.0,Blitz (inclusive)
+Titled Tue 19th Aug Late,1,100.0,Blitz (inclusive)
+Titled Tue 19th Dec Early,1,50.0,Blitz (inclusive)
+Titled Tue 19th Nov Early,1,50.0,Blitz (inclusive)
+Titled Tue 20th Dec Late,1,50.0,Blitz (inclusive)
+Titled Tue 21st Nov Early,1,100.0,Blitz (inclusive)
+Titled Tue 21st Oct 2025,1,50.0,Blitz (inclusive)
+Titled Tue 23rd Apr Early,1,50.0,Blitz (inclusive)
+Titled Tue 23rd Apr Late,1,50.0,Blitz (inclusive)
+Titled Tue 23rd Dec 2025,1,50.0,Blitz (inclusive)
+Titled Tue 23rd Sep 2025,1,0.0,Blitz (inclusive)
+Titled Tue 24th Jan Late,1,0.0,Blitz (inclusive)
+Titled Tue 24th Sep Late,1,0.0,Blitz (inclusive)
+Titled Tue 25th Feb Late,1,0.0,Blitz (inclusive)
+Titled Tue 25th Mar Early,1,0.0,Blitz (inclusive)
+Titled Tue 27th Sep Early,1,50.0,Blitz (inclusive)
+Titled Tue 27th Sep Late,1,50.0,Blitz (inclusive)
+Titled Tue 28th Feb Early,1,50.0,Blitz (inclusive)
+Titled Tue 29th Oct Early,1,50.0,Blitz (inclusive)
+Titled Tue 2nd Dec 2025,1,100.0,Blitz (inclusive)
+Titled Tue 3rd Jan Early,1,0.0,Blitz (inclusive)
+Titled Tue 4th Jul Late,1,100.0,Blitz (inclusive)
+Titled Tue 4th Nov 2025,1,0.0,Blitz (inclusive)
+Titled Tue 6th Aug Late,1,100.0,Blitz (inclusive)
+Titled Tue 6th Jan 2026,1,0.0,Blitz (inclusive)
+Titled Tue 6th May Early,1,50.0,Blitz (inclusive)
+Titled Tue 7th May Late,1,100.0,Blitz (inclusive)
+Titled Tue 9th May Early,1,100.0,Blitz (inclusive)
+Titled Tue 9th May Late,1,0.0,Blitz (inclusive)
+Titled Tue 9th Sep 2025,1,100.0,Blitz (inclusive)
+VI World Blitz,2,50.0,Blitz (inclusive)
+World Blitz 2016,1,50.0,Blitz (inclusive)
+World Blitz 2018,1,50.0,Blitz (inclusive)
+World Blitz 2019,1,50.0,Blitz (inclusive)
+World Blitz 2022,1,50.0,Blitz (inclusive)
+World Blitz TB 2019,2,75.0,Blitz (inclusive)
+Zurich CC Blitz 2014,1,100.0,Blitz (inclusive)
+chess.com Blitz Final 3m+2spm 2016,6,75.0,Blitz (inclusive)
+chess.com Blitz Final 5m+2spm 2016,8,68.75,Blitz (inclusive)
+chess.com Speed 3m+2spm 2017,7,57.14,Blitz (inclusive)
+chess.com Speed 5m+2spm 2017,8,75.0,Blitz (inclusive)
+Bullet Chess Winners 2023,32,46.88,Bullet (inclusive)
+chess.com Blitz Final 1m+1spm 2016,8,50.0,Bullet (inclusive)
+chess.com Speed 1m+1spm 2017,9,83.33,Bullet (inclusive)
+20th Amber Rapid,1,100.0,Rapid (verified)
+AI Cup Div 1 W,3,83.33,Rapid (verified)
+Aker CC Rapid,2,25.0,Rapid (verified)
+Carlsen Tour Final 2020,35,51.43,Rapid (verified)
+Chess.com Classic Winners,4,75.0,Rapid (verified)
+Clutch Chess: Champions,5,60.0,Rapid (verified)
+Cote d'Ivoire Rapid 2019,1,50.0,Rapid (verified)
+GCT Rapid Paris 2016,1,50.0,Rapid (verified)
+GCT Rapid Paris 2017,1,50.0,Rapid (verified)
+GCT Rapid YourNextMove,1,0.0,Rapid (verified)
+Opera Euro Rapid Prelim,1,100.0,Rapid (verified)
+Saint Louis Rapid 2020,1,100.0,Rapid (verified)
+Tata Steel India Rapid,1,100.0,Rapid (verified)
+World Rapid 2018,1,50.0,Rapid (verified)
+World Rapid 2019,1,50.0,Rapid (verified)
+World Rapid 2021,1,50.0,Rapid (verified)
+Zurich CC Rapid 2014,1,50.0,Rapid (verified)
+Chessable Masters Div 1 L,3,33.33,Rapid-dominant (uncertain)
+Chessable Masters GpA,2,75.0,Rapid-dominant (uncertain)
+Chessable Masters Winners,7,71.43,Rapid-dominant (uncertain)
+FTX Crypto Cup KO 2021,10,60.0,Rapid-dominant (uncertain)
+FTX Crypto Cup Prelim,1,50.0,Rapid-dominant (uncertain)
+Airthings Masters Div 1 W,9,55.56,Mixed format
+Airthings Masters Prelim,1,100.0,Mixed format
+Esports World Cup 2025,7,57.14,Mixed format
+Meltwater Tour Final 2021,3,83.33,Mixed format
+NIC Classic KO 2021,8,62.5,Mixed format
+chess.com SpeedChess 2022,28,48.21,Mixed format
+chess.com SpeedChess 2023,26,51.92,Mixed format
+chess.com SpeedChess Q2Sw,1,50.0,Mixed format
+11th Norway Armageddon,1,100.0,Other / unclassified
+11th Norway Chess 2023,1,50.0,Other / unclassified
+12th Norway Armageddon,2,50.0,Other / unclassified
+12th Norway Chess 2024,2,50.0,Other / unclassified
+13th Norway Armageddon,2,50.0,Other / unclassified
+13th Norway Chess 2025,2,50.0,Other / unclassified
+1st 3-0 Thu 25th Jun 2026,1,50.0,Other / unclassified
+1st 3-0 Thu 27th Nov 2025,1,0.0,Other / unclassified
+1st 3-0 Thu 29th Jan 2026,1,100.0,Other / unclassified
+20th Amber Blindfold,1,50.0,Other / unclassified
+2nd 3-0 Thu 27th Nov 2025,1,100.0,Other / unclassified
+2nd 3-0 Thu 29th Jan 2026,1,50.0,Other / unclassified
+2nd London Chess Classic,1,100.0,Other / unclassified
+2nd Sinquefield Cup 2014,2,75.0,Other / unclassified
+3rd London Chess Classic,1,100.0,Other / unclassified
+3rd Norway Chess 2015,1,50.0,Other / unclassified
+3rd Sinquefield Cup 2015,1,50.0,Other / unclassified
+45th Biel GM,2,50.0,Other / unclassified
+4th Final Masters,2,50.0,Other / unclassified
+4th London Chess Classic,1,50.0,Other / unclassified
+5th Kings Tournament,2,75.0,Other / unclassified
+5th Norway Chess 2017,1,50.0,Other / unclassified
+5th Sinquefield Cup 2017,1,50.0,Other / unclassified
+6th Norway Chess 2018,1,50.0,Other / unclassified
+6th Sinquefield Cup 2018,1,100.0,Other / unclassified
+6th Tal Memorial,1,100.0,Other / unclassified
+73rd Tata Steel GMA,1,100.0,Other / unclassified
+74th Tata Steel GMA,1,50.0,Other / unclassified
+75th Tata Steel GpA,1,100.0,Other / unclassified
+7th London Classic 2015,1,100.0,Other / unclassified
+7th Mikhail Tal Memorial,1,50.0,Other / unclassified
+7th Sinquefield Cup 2019,1,50.0,Other / unclassified
+8th Tal Memorial,1,100.0,Other / unclassified
+9th London Classic 2017,1,50.0,Other / unclassified
+9th Masters Final 2016,2,25.0,Other / unclassified
+CCT Final Playoff 2023,3,66.67,Other / unclassified
+Carlsen Inv Final 4,4,62.5,Other / unclassified
+Carlsen Inv Prelim,5,60.0,Other / unclassified
+Casablanca Chess 2024,2,75.0,Other / unclassified
+Chess Classic,1,50.0,Other / unclassified
+Corus A,1,50.0,Other / unclassified
+Croatia GCT 2019,1,100.0,Other / unclassified
+GM,2,50.0,Other / unclassified
+Lindores Abbey Final 8,12,54.17,Other / unclassified
+Lindores Abbey Prelim,1,50.0,Other / unclassified
+Magnus Carlsen Inv Prelim,1,50.0,Other / unclassified
+NIC Classic Prelim 2021,1,50.0,Other / unclassified
+Sinquefield Cup 2013,2,50.0,Other / unclassified
+Skilling Open Prelim,1,50.0,Other / unclassified
+Supreme Masters 2013,1,50.0,Other / unclassified
+TechM GCL 2024,2,50.0,Other / unclassified
+Trophee CCAS GpB,1,50.0,Other / unclassified
+Vugar Gashimov Mem 2014,2,100.0,Other / unclassified
+Zurich Chess Challenge 2014,1,100.0,Other / unclassified
+chess.com IoM Masters,1,50.0,Other / unclassified

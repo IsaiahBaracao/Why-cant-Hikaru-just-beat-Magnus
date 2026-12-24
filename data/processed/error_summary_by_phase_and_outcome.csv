@@ -1,0 +1,19 @@
+player,phase,game_outcome,moves,average_loss,serious_errors,serious_errors_per_100_moves
+Hikaru Nakamura,Late Game,Draw,2655,14.5,92,3.47
+Hikaru Nakamura,Late Game,Loss,1553,675.66,184,11.85
+Hikaru Nakamura,Late Game,Win,844,377.17,60,7.11
+Hikaru Nakamura,Middlegame,Draw,3018,16.8,96,3.18
+Hikaru Nakamura,Middlegame,Loss,2537,118.74,309,12.18
+Hikaru Nakamura,Middlegame,Win,1387,99.28,114,8.22
+Hikaru Nakamura,Opening,Draw,3636,10.86,47,1.29
+Hikaru Nakamura,Opening,Loss,2900,85.69,70,2.41
+Hikaru Nakamura,Opening,Win,1653,11.54,17,1.03
+Magnus Carlsen,Late Game,Draw,2656,15.11,106,3.99
+Magnus Carlsen,Late Game,Loss,821,402.14,89,10.84
+Magnus Carlsen,Late Game,Win,1609,455.68,108,6.71
+Magnus Carlsen,Middlegame,Draw,2996,17.46,94,3.14
+Magnus Carlsen,Middlegame,Loss,1367,477.64,175,12.8
+Magnus Carlsen,Middlegame,Win,2563,104.93,195,7.61
+Magnus Carlsen,Opening,Draw,3635,9.8,34,0.94
+Magnus Carlsen,Opening,Loss,1651,15.45,37,2.24
+Magnus Carlsen,Opening,Win,2900,13.21,54,1.86

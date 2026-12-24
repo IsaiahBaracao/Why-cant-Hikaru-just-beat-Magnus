@@ -1,0 +1,30 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             game_score   R-squared:                       0.057
+Model:                            OLS   Adj. R-squared:                 -0.021
+Method:                 Least Squares   F-statistic:                     2.390
+Date:                Thu, 24 Dec 2026   Prob (F-statistic):             0.0479
+Time:                        23:30:32   Log-Likelihood:                -31.394
+No. Observations:                  80   AIC:                             76.79
+Df Residuals:                      73   BIC:                             93.46
+Df Model:                           6                                         
+Covariance Type:              cluster                                         
+======================================================================================================================================================
+                                                                                         coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                              0.3609      0.172      2.102      0.036       0.024       0.697
+C(verified_category, Treatment(reference='Rapid (explicit)'))[T.Blitz (explicit)]      0.0443      0.104      0.426      0.670      -0.159       0.248
+C(verified_category, Treatment(reference='Rapid (explicit)'))[T.Bullet (explicit)]    -0.2025      0.163     -1.243      0.214      -0.522       0.117
+C(era, Treatment(reference='Early'))[T.Middle]                                         0.0094      0.124      0.076      0.939      -0.233       0.252
+C(era, Treatment(reference='Early'))[T.Recent]                                         0.1972      0.169      1.169      0.242      -0.133       0.528
+C(magnus_color, Treatment(reference='Black'))[T.White]                                 0.0901      0.076      1.191      0.234      -0.058       0.238
+elo_difference_100                                                                     0.1419      0.158      0.897      0.370      -0.168       0.452
+==============================================================================
+Omnibus:                       14.989   Durbin-Watson:                   2.343
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):                3.963
+Skew:                          -0.023   Prob(JB):                        0.138
+Kurtosis:                       1.911   Cond. No.                         12.8
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)

@@ -1,0 +1,7 @@
+era,beneficiary,eligible_games,games_with_opportunity,games_with_preserved_opportunity,opportunity_rate_percent,preservation_rate_percent
+Early (2005-2015),Hikaru Nakamura,29,5,3,17.24,60.0
+Early (2005-2015),Magnus Carlsen,29,17,12,58.62,70.59
+Middle (2016-2020),Hikaru Nakamura,98,27,22,27.55,81.48
+Middle (2016-2020),Magnus Carlsen,101,61,53,60.4,86.89
+Recent (2021-2026),Hikaru Nakamura,158,65,54,41.14,83.08
+Recent (2021-2026),Magnus Carlsen,158,81,63,51.27,77.78
