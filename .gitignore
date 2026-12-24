@@ -179,3 +179,7 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# Local backups and generated engine binaries
+*.bak
+engines/stockfish/
+data/processed/*_verified_backup.csv

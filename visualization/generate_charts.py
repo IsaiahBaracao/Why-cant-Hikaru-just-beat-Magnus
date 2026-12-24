@@ -127,7 +127,7 @@ def p7(ax):
     ax.set_ylabel("Eligible games with ≥1 opportunity (%)"); ax.set_ylim(0,100)
     for b,v in zip(bars,vals): ax.text(b.get_x()+b.get_width()/2,v+2,f"{v:.2f}%",ha="center")
 items.append(make_chart("07 | Creation of winning opportunities","07_opportunity_creation.png",
- f"Magnus created at least one qualifying opportunity in {gg.loc['Magnus Carlsen','creation']:.2f}% of eligible games, compared with {gg.loc['Hikaru Nakamura','creation']:.2f}% for Hikaru. The saved event-cluster bootstrap estimated a Magnus-minus-Hikaru difference of +21.19 percentage points (95% CI +11.94 to +30.29).",
+ f"Magnus created at least one qualifying opportunity in {gg.loc['Magnus Carlsen','creation']:.2f}% of eligible games, compared with {gg.loc['Hikaru Nakamura','creation']:.2f}% for Hikaru. The saved game-cluster bootstrap estimated a Magnus-minus-Hikaru difference of +23.63 percentage points (95% CI +14.13 to +32.99).",
  "This is the clearest opportunity-related difference in the current analysis. The result is conditional on the project's definition of a qualifying Stockfish-detected opportunity.",p7))
 
 # 08 opportunity conditional rates
@@ -139,7 +139,7 @@ def p8(ax):
     pv.plot(kind="bar",ax=ax)
     ax.set_ylabel("Rate (%)"); ax.set_ylim(0,100); ax.set_xlabel(""); ax.tick_params(axis="x",rotation=12)
 items.append(make_chart("08 | Preservation and winning after opportunities","08_opportunity_conversion.png",
- "Once a qualifying opportunity existed, the two players' estimated preservation rates were similar. The saved bootstrap difference for preservation was −0.94 percentage points (95% CI −10.59 to +8.62); the intervals for win-after-opportunity and win-after-preservation also crossed zero.",
+ "Once a qualifying opportunity existed, the two players' estimated preservation rates were similar. The saved bootstrap difference for preservation was -2.91 percentage points (95% CI -11.90 to +6.48); the bootstrap differences for win-after-opportunity (+5.43 points, 95% CI -6.65 to +17.64) and win-after-preservation (+7.64 points, 95% CI -3.60 to +19.18) also crossed zero.",
  "The conditional samples are smaller than the full 412-game dataset. The analysis does not establish a reliable difference in conversion once an opportunity has been created.",p8))
 
 # 09 time control score

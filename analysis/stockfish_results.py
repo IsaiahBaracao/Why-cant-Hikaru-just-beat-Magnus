@@ -76,9 +76,9 @@ def show_saved_results():
           "for Magnus and 109.14 for Hikaru. This small difference alone "
           "does not establish a meaningful overall accuracy advantage.")
     print("The opportunity analysis found that Magnus created at least one "
-          "qualifying opportunity in 55.21% of eligible games, versus 34.04% "
+          "qualifying opportunity in 57.99% of eligible games, versus 34.39% "
           "for Hikaru. Conditional preservation/conversion differences were "
-          "not established as statistically conclusive.")
+          "not established as statistically conclusive. The latest cluster-bootstrap differences were ?2.91 pp for preservation, +5.43 pp for winning after an opportunity, and +7.64 pp for winning after preservation; all three confidence intervals crossed zero.")
     print("\n5. IMPORTANT LIMITATIONS")
     print("- Stockfish findings depend on engine version, depth, settings, and thresholds.")
     print("- The saved move analysis used Stockfish 19 at depth 10.")

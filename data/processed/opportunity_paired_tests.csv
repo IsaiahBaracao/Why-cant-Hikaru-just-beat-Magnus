@@ -1,5 +1,5 @@
 matched_games,hikaru_only,magnus_only,p_value,comparison
-253,56,114,1.0233194693511052e-05,Opportunity creation
-26,7,5,0.7744140625,Opportunity preservation
-26,10,7,0.629058837890625,Win after opportunity
-10,3,4,1.0,Win after preservation
+253,58,124,1.1185548577208841e-06,Opportunity creation
+24,6,5,1.0,Opportunity preservation
+24,9,8,1.0,Win after opportunity
+10,3,5,0.7265625,Win after preservation

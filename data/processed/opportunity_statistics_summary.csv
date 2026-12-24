@@ -1,9 +1,9 @@
 player,metric,successes,total,rate_percent,ci_lower_percent,ci_upper_percent
-Hikaru Nakamura,Opportunity creation,97,285,34.04,28.78,39.72
-Hikaru Nakamura,Opportunity preservation,79,97,81.44,72.56,87.93
-Hikaru Nakamura,Win after opportunity,63,97,64.95,55.05,73.71
-Hikaru Nakamura,Win after preservation,58,79,73.42,62.76,81.91
-Magnus Carlsen,Opportunity creation,159,288,55.21,49.43,60.85
-Magnus Carlsen,Opportunity preservation,128,159,80.5,73.66,85.91
-Magnus Carlsen,Win after opportunity,112,159,70.44,62.93,76.98
-Magnus Carlsen,Win after preservation,104,128,81.25,73.61,87.06
+Hikaru Nakamura,Opportunity creation,98,285,34.39,29.11,40.08
+Hikaru Nakamura,Opportunity preservation,82,98,83.67,75.11,89.69
+Hikaru Nakamura,Win after opportunity,64,98,65.31,55.47,73.99
+Hikaru Nakamura,Win after preservation,60,82,73.17,62.7,81.56
+Magnus Carlsen,Opportunity creation,167,288,57.99,52.22,63.54
+Magnus Carlsen,Opportunity preservation,135,167,80.84,74.2,86.09
+Magnus Carlsen,Win after opportunity,118,167,70.66,63.35,77.04
+Magnus Carlsen,Win after preservation,109,135,80.74,73.28,86.5

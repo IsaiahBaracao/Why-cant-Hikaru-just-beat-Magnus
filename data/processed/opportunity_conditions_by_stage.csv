@@ -1,7 +1,7 @@
 stage,beneficiary,eligible_game_stages,serious_error_events,opportunities_created,opportunities_preserved,opportunity_rate_percent,preservation_rate_percent
-Late Game,Hikaru Nakamura,134,303,48,28,15.84,58.33
-Late Game,Magnus Carlsen,140,336,77,52,22.92,67.53
-Middlegame,Hikaru Nakamura,220,464,79,60,17.03,75.95
-Middlegame,Magnus Carlsen,224,519,120,87,23.12,72.5
-Opening,Hikaru Nakamura,100,125,28,17,22.4,60.71
-Opening,Magnus Carlsen,92,134,37,23,27.61,62.16
+Late Game,Hikaru Nakamura,134,303,45,28,14.85,62.22
+Late Game,Magnus Carlsen,140,336,81,55,24.11,67.9
+Middlegame,Hikaru Nakamura,220,464,84,61,18.1,72.62
+Middlegame,Magnus Carlsen,224,519,127,96,24.47,75.59
+Opening,Hikaru Nakamura,100,125,24,16,19.2,66.67
+Opening,Magnus Carlsen,92,134,36,24,26.87,66.67

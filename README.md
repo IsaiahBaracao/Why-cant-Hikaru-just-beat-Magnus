@@ -44,7 +44,7 @@ Other principal findings from the current analyses:
 - Magnus scored **63.38%** when playing White and **51.26%** when playing Black.
 - The descriptive head-to-head score was 64.29% in the early era, 59.72% in the middle era, and 54.57% in the recent era. The overall era comparison was not statistically significant.
 - Stockfish analysis covered approximately 40,381 move records. The average evaluation losses were close: 107.79 centipawns for Magnus and 109.14 for Hikaru.
-- Magnus received qualifying winning opportunities in 55.21% of eligible games, compared with 34.04% for Hikaru. The analysis did not establish a significant difference in preservation or conversion rates conditional on an opportunity.
+- Magnus received qualifying winning opportunities in 57.99% of eligible games, compared with 34.39% for Hikaru. The analysis did not establish a significant difference in preservation or conversion rates conditional on an opportunity.
 - The time-control analysis did not establish convincing performance differences between the classified formats after adjustment.
 - The additive time-control/color model estimated a positive White-minus-Black association for Magnus across the six categories. The formal color-by-time-control interaction tests were borderline but did not meet the conventional 0.05 significance threshold.
 
