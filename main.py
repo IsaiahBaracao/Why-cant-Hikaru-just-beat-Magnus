@@ -113,7 +113,7 @@ def run_analysis():
 
 def run_stockfish_analysis():
     """Run the resumable Stockfish move-evaluation pipeline."""
-    print("\\n=== FRESH STOCKFISH ENGINE ANALYSIS ===")
+    print("\n=== FRESH STOCKFISH ENGINE ANALYSIS ===")
     try:
         from analysis.pgn_setup import ensure_pgn_files
         ensure_pgn_files()
@@ -122,9 +122,9 @@ def run_stockfish_analysis():
         from analysis.stockfish_analysis import main as run_stockfish
         run_stockfish()
     except Exception as exc:
-        print(f"\\nSTOCKFISH ANALYSIS FAILED\\n{exc}")
+        print(f"\nSTOCKFISH ANALYSIS FAILED\\n{exc}")
         return 1
-    print("\\nStockfish analysis finished. Review data/processed/ for updated outputs.")
+    print("\nStockfish analysis finished. Review data/processed/ for updated outputs.")
     return 0
 
 
