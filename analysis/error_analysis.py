@@ -34,23 +34,34 @@ def determine_outcome(row):
     result = row["result"]
     player = row["player"]
 
+    if player not in ["Magnus Carlsen", "Hikaru Nakamura"]:
+        raise ValueError(
+            f"Unknown player: {player}"
+        )
+
     if result == "1/2-1/2":
         return "Draw"
 
     if result not in ["1-0", "0-1"]:
         return "Unfinished"
 
-    is_white = (
-        "Carlsen" in row["white"]
-        if player == "Magnus Carlsen"
-        else "Nakamura" in row["white"]
-    )
+    white = str(row["white"])
+
+    if "Carlsen" in white:
+        white_player = "Magnus Carlsen"
+    elif "Nakamura" in white:
+        white_player = "Hikaru Nakamura"
+    else:
+        raise ValueError(
+            f"Unknown White player: {white}"
+        )
+
+    is_white = player == white_player
 
     if result == "1-0":
         return "Win" if is_white else "Loss"
 
     return "Loss" if is_white else "Win"
-
 
 def main():
 
